@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-08T13:16:25+00:00",
+ "gerado_em": "2026-12-08T20:19:40+00:00",
  "aviso": null,
  "posts": [
   {
@@ -55,10 +55,10 @@
    "metricas": {
     "curtidas": 28,
     "comentarios": 0,
-    "alcance": 286,
+    "alcance": 287,
     "salvamentos": 6,
     "compartilhamentos": 0,
-    "views": 792
+    "views": 795
    }
   },
   {
@@ -79,7 +79,7 @@
     "alcance": 2285,
     "salvamentos": 11,
     "compartilhamentos": 4,
-    "views": 3285
+    "views": 3287
    }
   },
   {
@@ -143,7 +143,7 @@
     "alcance": 136,
     "salvamentos": 0,
     "compartilhamentos": 0,
-    "views": 475
+    "views": 479
    }
   },
   {
@@ -182,10 +182,10 @@
    "metricas": {
     "curtidas": 13,
     "comentarios": 0,
-    "alcance": 298,
+    "alcance": 299,
     "salvamentos": 3,
     "compartilhamentos": 2,
-    "views": 450
+    "views": 451
    }
   },
   {
@@ -210,10 +210,10 @@
    "metricas": {
     "curtidas": 8,
     "comentarios": 0,
-    "alcance": 162,
+    "alcance": 163,
     "salvamentos": 0,
     "compartilhamentos": 0,
-    "views": 488
+    "views": 493
    }
   },
   {
@@ -227,12 +227,33 @@
    "legenda": "Câmera lenta travando? Quase sempre é porque você gravou em 30 quadros.\n\nPra ficar lento e liso, você precisa gravar mais quadros do que vai mostrar.\n\n60p numa timeline 24p: 2,5× mais lento\n120p numa timeline 24p: 5× mais lento\n\nGravou em 30 e puxou a velocidade pra baixo? O programa não tem quadro sobrando, então repete os mesmos e fica tudo picotado.\n\nNo Premiere: botão direito no clipe > Modificar > Interpretar filmagem > 24. O clipe já entra lento e lisinho na timeline.\n\nE não esquece do obturador: gravando em 120, vai pra 1/250.\n\nSalva pra lembrar na próxima gravação.\n\n#cameralenta #videomaker #filmmaking #dicadecamera #slowmotion",
    "midias": [],
    "metricas": {
-    "curtidas": 0,
+    "curtidas": 4,
     "comentarios": 0,
-    "alcance": 0,
+    "alcance": 276,
     "salvamentos": 0,
-    "compartilhamentos": 0,
-    "views": 0
+    "compartilhamentos": 2,
+    "views": 379
+   }
+  },
+  {
+   "id": "18134487688851722",
+   "origem": "instagram",
+   "titulo": "Essa pizzaria não existe, mas você pode criar um vídeo assim para a sua marca favorita. 🍕",
+   "tipo": "reel",
+   "quando": "2026-12-08T19:36:44+00:00",
+   "status": "publicado",
+   "link": "https://www.instagram.com/reel/DgsxRZ7spKU/",
+   "legenda": "Essa pizzaria não existe, mas você pode criar um vídeo assim para a sua marca favorita. 🍕\nComente CLAUDE que eu te mostro como funciona",
+   "midias": [
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/952349819_1853818562430009_7028350133865685573_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEfsqBS6DCXxmxb1St8QcRWXn3fuFm80xFefd-4WbzTESuvYjAxJSKaYCbkq2ls8uaojPm4hbO-9847aNC2pqDB&_nc_ohc=_Wmhc_jotEwQ7kNvwGQaSbJ&_nc_oc=AdqIq87mmobb1UtiMa1vqwimvOh4u1-Re7-n9YoTQxXDgwCbbWW_XQZvvtJnN8j1zSU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQJxzb_iTTlB9Jowsr2GYmBHLuBw9QO9J-kqQF3DShaNxGdrI5tIMt_t_fD9k3DBY1BM_HOJR5267Q&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVlQWbIFnwgXZXOSPRLEyAJPOneFQ-fTZ70DIN6nEGdSQ&oe=6B1E44E6"
+   ],
+   "metricas": {
+    "curtidas": 1,
+    "comentarios": 0,
+    "alcance": 69,
+    "salvamentos": 1,
+    "compartilhamentos": 1,
+    "views": 146
    }
   },
   {
@@ -245,15 +266,15 @@
    "link": "https://www.instagram.com/reel/DglUYBdBVZx/",
    "legenda": "Vídeo com movimento travado, meio robótico? Muitas vezes é o obturador.\n\nA regra é simples: o número de baixo da fração tem que ser o dobro do frame rate.\n\n24p: 1/50\n30p: 1/60\n60p: 1/125\n\nCom o obturador rápido demais, cada quadro sai congelado e o movimento fica picotado. Na regra certa aparece aquele borrãozinho leve, que é o que dá a cara de cinema.\n\nFicou claro demais? Deixa o obturador quieto e fecha a abertura, baixa o ISO ou usa um filtro ND.\n\nSalva pra lembrar na próxima gravação.\n\n#obturador #videomaker #filmmaking #dicadecamera #shutterspeed",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/942027911_18487083502117088_3745479520183835208_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeE1-rwB8krn_FpiG4UZK6IFjo4BVaLaLpaOjgFVotoullWWSzs9HS1HkbvKZB3E4J1Ex0LazRA7k-16CJDvweBU&_nc_ohc=X5abEX0OSnMQ7kNvwGRelus&_nc_oc=Ados2U7E1ms5zAnhhgBRnCB9z4vumf7jkEYKNlHOEirsIc7g3YNpwOJyEt6XF7Nn380&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQJmvqCT5T6-fwdTNfBQ17FEXTamA1NiI1mFBS2UXWswkAJXLcTjVRnJbEWtVPey1aG2SJXmHF3i2g&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQWTdVvB9guDyjzHypgCBinQ1BboFhGzg0pMzCslgNE3Dg&oe=6B1DE658"
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/942027911_18487083502117088_3745479520183835208_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeE1-rwB8krn_FpiG4UZK6IFjo4BVaLaLpaOjgFVotoullWWSzs9HS1HkbvKZB3E4J1Ex0LazRA7k-16CJDvweBU&_nc_ohc=X5abEX0OSnMQ7kNvwEeOp1o&_nc_oc=AdrHHt9wK83bbf6fuXndaNRucPz2MEIBoKWhrSYwW8Y2nq4I8VfFdtceNghlZlDNy1Y&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQI4J0Y7j1vB_omWyPGwOCwbRDSNmt2ScWkSk2EfgzWV7BLkYuOSQtyz_f70dVwGw7TUu7IBhFwmUw&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUzl-n-xtrQDTkTj8Ys5oLKG61v_yzSlOIRTbWOBnGXLg&oe=6B1E1E98"
    ],
    "metricas": {
-    "curtidas": 58,
+    "curtidas": 59,
     "comentarios": 0,
-    "alcance": 895,
+    "alcance": 907,
     "salvamentos": 20,
     "compartilhamentos": 6,
-    "views": 1085
+    "views": 1100
    }
   },
   {
@@ -266,15 +287,15 @@
    "link": "https://www.instagram.com/reel/Dgknj8SI0Zc/",
    "legenda": "Você já sabe fazer uma edição simples. Agora, imagina transformar esse mesmo vídeo em um que faz a pessoa parar de rolar o feed. 👀\n\nÉ isso que eu ensino no Claude Edit: como usar IA pra sair do básico e criar edições que chamam atenção logo nos primeiros segundos, sem precisar dominar edição avançada.\n\nComenta **EDIT** que eu te mando os detalhes. 🎬",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/942182500_18487042465117088_6346793597002791844_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeGNCAjaJT39ArCSLoSn-qH0cPZmvAG1b4dw9ma8AbVvh7yCfBcogWqFP_4I3-kdMCWAKnDOrS1dZsPZkJdzNy88&_nc_ohc=ZMXu_Jol1p4Q7kNvwHGnlDB&_nc_oc=AdrCNtL6xKaKQD9nqgWphLJFZUwMsQKdJGiUvOqM7PgbXTKcBsgBCfhnvFTIrytscTg&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLwn6Pp-APwUH8gw2fU6KdzNzEuxi22qR03DVXwlrha7q3B3LTBaVsqEjR4NUrqH4V-okglHJN_Lw&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQUDSqEEGNL7lVIrAPAh4RYHfkNw5mL6cHDmTUdYvZxgBw&oe=6B1DDC14"
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/942182500_18487042465117088_6346793597002791844_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeGNCAjaJT39ArCSLoSn-qH0cPZmvAG1b4dw9ma8AbVvh7yCfBcogWqFP_4I3-kdMCWAKnDOrS1dZsPZkJdzNy88&_nc_ohc=ZMXu_Jol1p4Q7kNvwEerJ-S&_nc_oc=AdrTV9iHmdUUnVuvgBD9i7DlGhMaz-XhY5ucug7NzxMUZlPGslrAZGdlRTtAOCmxYUs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQI7e9lrXlZwioWizx2Y5TxfcfwM47CtGomTawQCBnAwBGX6_6wXlyePb3uG80RVI3f0vWZo3hWqNg&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVR8BrCkMOp3Xs4seUq4VS3oGZlt-C1H83q7l4RPpG3yw&oe=6B1E4C94"
    ],
    "metricas": {
     "curtidas": 19,
     "comentarios": 3,
-    "alcance": 283,
+    "alcance": 292,
     "salvamentos": 1,
     "compartilhamentos": 0,
-    "views": 417
+    "views": 430
    }
   },
   {
@@ -287,15 +308,15 @@
    "link": "https://www.instagram.com/reel/DgfxEJjzNto/",
    "legenda": "Receber uma mensagem dessas dá gosto. 😅\n\nO Isaque fez a primeira edição dele no Claude Edit em menos de 30 minutos. Gravou, pediu em português os cortes, a legenda palavra por palavra, animação e som. Depois, revisou e aprovou.\n\nFoi para ensinar esse processo que montei o curso, do zero, em 36 aulas curtas. Na primeira, a gente já instala tudo junto.\n\nSe quiser aprender também, o link está na bio. Você vai precisar de computador e plano pago do Claude. 🎬\n\n#ClaudeEdit #EdicaoDeVideo #Videomaker #Reels",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/942014637_18486931150117088_5010592087350259923_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH7Feo8NWOulB-RMzkRWwDrK_ORG8vImyYr85Eby8ibJvJNACoDfCwG3nhnkEnDYQOYgWWl-CCILX44CwuDzNZd&_nc_ohc=LFbOqDBPLLMQ7kNvwEnFRFB&_nc_oc=AdovzXP8uUNQrnTsQlNmZ19N_9Ucb92UFkBAWXB5SQOLTgHYMGpuvUrWuB_Ce_WM2L0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKZXWphw8I0l9QMBb9FRS7w1hwTNpJ4MRyL9DZtVNwbQS7LoaM5RlwDI_M4UMwAFaqfEWI2IYG-dg&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQXzPRqlJZkBbF9x6WNCfyTHv9S-PwctkwrgQIHafaRqpA&oe=6B1DED64"
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/942014637_18486931150117088_5010592087350259923_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH7Feo8NWOulB-RMzkRWwDrK_ORG8vImyYr85Eby8ibJvJNACoDfCwG3nhnkEnDYQOYgWWl-CCILX44CwuDzNZd&_nc_ohc=LFbOqDBPLLMQ7kNvwEGXpu_&_nc_oc=AdrarTJp5tc3nn2Sa-d9UOfwSHmC-TRWLP3ErOgOtFRPawDEdQtXf-gRnQqEC-AifIg&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKxTy1UIQlVyC60f4YmynKGBsFtsXFiimxFulk6mWHwbFvhM5ybXtKio_VcmM19ftXkD7Kezc5-og&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUuSfZ96D8xLGaakVip6DdHC1gGM5XI66AhxP2Hj-ok3A&oe=6B1E25A4"
    ],
    "metricas": {
     "curtidas": 6,
     "comentarios": 4,
-    "alcance": 236,
+    "alcance": 242,
     "salvamentos": 0,
     "compartilhamentos": 0,
-    "views": 328
+    "views": 338
    }
   },
   {
@@ -308,7 +329,7 @@
    "link": "https://www.instagram.com/reel/Dgfvm-sToC1/",
    "legenda": "Editar um Reel fica bem mais leve quando você sabe por onde começar. 😅\n\nNeste vídeo, mostro em 5 passos como organizo o vídeo bruto, abro o Claude Code, uso uma Skill e peço a edição do meu jeito — com cortes, legendas e palavras-chave.\n\nSalva para testar no próximo vídeo. Se quiser conhecer as Skills que uso nos vídeos de clientes, o link está na bio. 🤍\n\n#ClaudeCode #EdicaoDeVideo #Reels #CriacaoDeConteudo",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/942547971_1669010548018141_6636463200895716639_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH7JWNRvofizBph6b7BtTADPFwIF91N9dM8XAgX3U3106bZG3cbFoEYE1zBBSC7ziqiE1PR0w6Az4vBDAm76d4s&_nc_ohc=KcbHCaTh3skQ7kNvwGecR7C&_nc_oc=Adq5Cc-5kKszKPyODOpD_plLbfc1e3p9_pLlvgcZXiEDQ-yYaqUO-dzTUx55EcSGTdY&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQL6szR9_ScPKSlTDNYhJJTJ5Nwg4HPMVh2VUJBhnTzjEVi4947AkIlQhVPHHjL8mQchuDPJIToYzA&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQX0r_yN6P5b1ENbonionQOqlQQ7IVzlLIJw5aJnGI5Q_w&oe=6B1DC3A9"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/942547971_1669010548018141_6636463200895716639_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH7JWNRvofizBph6b7BtTADPFwIF91N9dM8XAgX3U3106bZG3cbFoEYE1zBBSC7ziqiE1PR0w6Az4vBDAm76d4s&_nc_ohc=KcbHCaTh3skQ7kNvwFg4A_2&_nc_oc=AdrUEba5EC9aD6Pyo_0gFoj1XZVIbmqA5TDQTCQpGUUnCeqfa58uILVYiUP1klcFsgk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQJUQNGOm1YFhLXNeB293COsLnIgzZtLWaFd0lmiEuV6Ld3SXzFlwVtTAJ_MIeb7knNwX1CacTfygg&_nc_ct=FQQ1Ciw8FQoVCgAAAA&oh=00_AQVM1bulA4VzfJbfY1eIxCHNXykOacyPQ5WViDOst4n-mw&oe=6B1E3429"
    ],
    "metricas": {
     "curtidas": 6,
@@ -329,15 +350,15 @@
    "link": "https://www.instagram.com/reel/DgfqmJ3I8Hh/",
    "legenda": "Editar um Reel fica bem mais leve quando você sabe por onde começar. 😅\n\nNeste vídeo, mostro em 5 passos como organizo o vídeo bruto, abro o Claude Code, uso uma Skill e peço a edição do meu jeito — com cortes, legendas e palavras-chave.\n\nSalva para testar no próximo vídeo. Se quiser conhecer as Skills que uso nos vídeos de clientes, o link está na bio. 🤍\n\n#ClaudeCode #EdicaoDeVideo #Reels #CriacaoDeConteudo",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/940561684_18486772525117088_2626566847794318654_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeF9arp-kkNlLTPRG6PvLe5a0eHaxukhgcrR4drG6SGByn7Xol_o5tdHLuuIoDOaeQMJkYB2tE-_UEngoHMFYx61&_nc_ohc=hindgeISPEUQ7kNvwEs3fZf&_nc_oc=AdocF0QIMCQ_3CL_4PQF-Hqos3Yk5xoBxVOUBby3qluLOP-0reHLAXJTOJ0cZfYEVbo&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLszGs7BSD-kTEdYhLn03TmHDM00RMX_d0OKQFdphCdpFvl4cyPu-ia-oYLbYQlu2qzYFIgMUTFdw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQV4XwECM3K-94mXKFgzpgY8FspUGVQdnJESgi2Ynw4kHA&oe=6B1DE750"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/940561684_18486772525117088_2626566847794318654_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeF9arp-kkNlLTPRG6PvLe5a0eHaxukhgcrR4drG6SGByn7Xol_o5tdHLuuIoDOaeQMJkYB2tE-_UEngoHMFYx61&_nc_ohc=hindgeISPEUQ7kNvwF9FFaP&_nc_oc=Ado1tWnL92rIshKj60CGjRzIS5tBWyncOv3JuGN5d2ru4jOnTsVYQs2KysTH4KpYaDE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKkfgPa4CZ55qlWJxURxReFfOfiwcDnhmVH9XMGFtRJeeBfbOYGxZ1HblbZYG3TIj3CUH6QdgZ6aw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQU2qXCf3kJ4u_HmrLQ98tNkBgX9UUqgMw7wU1CzZfH14A&oe=6B1E1F90"
    ],
    "metricas": {
     "curtidas": 4,
     "comentarios": 0,
-    "alcance": 193,
+    "alcance": 196,
     "salvamentos": 2,
     "compartilhamentos": 1,
-    "views": 317
+    "views": 324
    }
   },
   {
@@ -350,15 +371,15 @@
    "link": "https://www.instagram.com/reel/DgdihbfxGmp/",
    "legenda": "Se você ainda edita de madrugada, esse Reel é pra você. 😅\n\nHoje eu passo os cortes, legendas, motion e som para o Claude e reviso o resultado antes de entregar.\n\nNo Claude Edit eu mostro esse processo, passo a passo. Comenta EDIT que eu te mando o link no Direct.\n\nA oferta é por tempo limitado. Para acompanhar, você precisa de computador e plano pago do Claude.\n\n#videomaker #edicaodevideo #reels #claude #inteligenciaartificial",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/939876092_18486650668117088_2660102433327681656_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEQqEsMfbrXCHAXVlQJ1wEmgM5-VOclDrOAzn5U5yUOs-cRpudLaP8h-tkestve1PYtjlIV6pFSSMX2SK34GEdU&_nc_ohc=06ioNRBr-9AQ7kNvwFW8H-p&_nc_oc=AdolEFTa72F5fTh83PTnK7fH9RNe-mYQMK5oLVs3aScyO_P2uaqdeutDKgBCdNx1sWI&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLz4P0-WecO_H_V3uAUN6EGYxuIs6_c7ijK4gQFoEeG7-fe4DoxKDXg723PW1xs-en524If_8e0SA&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQVaiF6NdVXEzoIJ6EG3BG0bdif0CW4Sdcw4v7xmoN9CRw&oe=6B1DD8C5"
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/939876092_18486650668117088_2660102433327681656_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEQqEsMfbrXCHAXVlQJ1wEmgM5-VOclDrOAzn5U5yUOs-cRpudLaP8h-tkestve1PYtjlIV6pFSSMX2SK34GEdU&_nc_ohc=06ioNRBr-9AQ7kNvwHX0krX&_nc_oc=AdpV706ElYOun4_LWjQzoKQi0R_jlsc_DDk9rvBs9H44oKKMRtkL6xrbeVCxi82z100&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQIFaArrMPb9TXrnq4RcDMM-wcgCD0El__9gpyPaAJvXfwvfn_J-jV7Crl0jbCA_YRp9ZjBOmO1-sA&_nc_ct=FQQ1Ciw8FQoVDAAAAA&oh=00_AQUVaTB7cwJMqwwRPSmn2vHbScnUgc34M6ivZgwjlWKWwA&oe=6B1E4945"
    ],
    "metricas": {
     "curtidas": 14,
     "comentarios": 4,
-    "alcance": 323,
+    "alcance": 328,
     "salvamentos": 3,
     "compartilhamentos": 4,
-    "views": 486
+    "views": 489
    }
   },
   {
@@ -371,15 +392,15 @@
    "link": "https://www.instagram.com/reel/DgTfNAjoK-U/",
    "legenda": "E o trampo é em outra cidade 😢\n\n@juniorcouttop não ajuda kkk\n\n#audiovisual #videomaker #filmmaker #fotografo #video",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/931215109_18485994589117088_6114152599027280978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeF6KbZp80KjM97Dzm7DFCzK9EubvBDkMxf0S5u8EOQzF_QwiLo3c19pj1EsXpMDnebQyDEItBg_59kmGowsxGfF&_nc_ohc=DUjNkMbEG7wQ7kNvwFujSOZ&_nc_oc=Adqup0phZBRHiZ3KUqOxwuTBu5UBQZ0YxOm3OcSoBnpIJP5Nzh4Us1W08etdIxNiNWQ&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQJyIsSIUdOzcx_13tcDCMeXhKeDS9cNVfAw9j4-kXugLv0TF69kgwqvuAknWfadHOWD3gGCxlUKgg&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXe9Y6ihCGaXgHJQ_kGZRzA6m6J_-aJM5vPXcWnhMLJgQ&oe=6B1DED3F"
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/931215109_18485994589117088_6114152599027280978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeF6KbZp80KjM97Dzm7DFCzK9EubvBDkMxf0S5u8EOQzF_QwiLo3c19pj1EsXpMDnebQyDEItBg_59kmGowsxGfF&_nc_ohc=DUjNkMbEG7wQ7kNvwGnxiQh&_nc_oc=AdoQqrdlbFaMff7N3o8s5cwc6Y7slP-60-BJk5Qjs1wG8DmqRcUYNYlhfnaRW7vzkW8&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQL8Je0cRMdCkVNtZauEsJfJYiTMV1_LBS-EC-GpjrYgv-ll_tBQ-z9hKNPStKxQUD0_eoUF0LHjzg&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWoD2NCWnjyBxjcxQsnDGIfEQBonQOHR7WzI18RNDQXZg&oe=6B1E257F"
    ],
    "metricas": {
-    "curtidas": 216,
+    "curtidas": 217,
     "comentarios": 38,
-    "alcance": 3269,
+    "alcance": 3274,
     "salvamentos": 6,
     "compartilhamentos": 38,
-    "views": 5005
+    "views": 5025
    }
   },
   {
@@ -392,7 +413,7 @@
    "link": "https://www.instagram.com/reel/DgQNU5Lo8-F/",
    "legenda": "Use com moderação!\nNão substitui uma foto tá? É somente um frame do vídeo\n\n#audiovisual #videomaker #filmmaker #sony",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/931655854_18485780848117088_6191883805916761088_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFWy2paAjeLqGRHEp3AuPMb-Tsh0PvNPMn5OyHQ-808yeqtXxPFsm36L-TMDa7ZgH6xoFQpYwnuDOamYsuc-t8Y&_nc_ohc=CLt835AruqgQ7kNvwEYq9mr&_nc_oc=AdoZr_6DJ61uodwRu5AcaVtX3UTqp1dXhe2iz3D9LuA9q-XG3U4gsGEBxb026d3xBBo&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQI80QJ6X_pbsv8GvXIjWTqz1Z9FGZbGmc15MAjg1TRMb27wnoVUynwWr5SAvdxoxzKxLnk1jJ5lXA&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQXwTOuMcxiz7ahoKVCzSzkkpHTFVI2OLibYf5MwhS072w&oe=6B1DDDB2"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/931655854_18485780848117088_6191883805916761088_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFWy2paAjeLqGRHEp3AuPMb-Tsh0PvNPMn5OyHQ-808yeqtXxPFsm36L-TMDa7ZgH6xoFQpYwnuDOamYsuc-t8Y&_nc_ohc=CLt835AruqgQ7kNvwHrKfg-&_nc_oc=AdpObpq3cGOqcMoRbgVwhJ4Qtl8gZM7rJlOq1UihCg4dBNryLmjgjUvdZU_A-OrbMx4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQI-ZteXCk4jtkAU-cyCSnEm6E0M5wUMvPOkqHLQbFuX3z8R6Sb60sOZD3YWzk530iuxGGyOAvZm7Q&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVrVkhhudebptA4ZdgTnBo1b-k-NILEjtVW6lBnnhtCoA&oe=6B1E4E32"
    ],
    "metricas": {
     "curtidas": 159,
@@ -400,7 +421,7 @@
     "alcance": 3201,
     "salvamentos": 62,
     "compartilhamentos": 51,
-    "views": 3907
+    "views": 3908
    }
   },
   {
@@ -413,7 +434,7 @@
    "link": "https://www.instagram.com/reel/DgIkLoLoDJw/",
    "legenda": "Vou te ensinar a trabalhar com apenas duas luzes! @brunocostaft \n\n#audiovisual #videomaker #filmmaker #mobile #video",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/923358308_18485319604117088_2138282325333179546_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHpXzzuFsvdPz8IRvZFoqFh-DBmvYfOv_X4MGa9h86_9WvMWbE_RVxQcajcAHaqG6AViV1Q0ya0U_xYOA3ss5gM&_nc_ohc=ZCOxX57mO9sQ7kNvwHjy3VP&_nc_oc=AdqUYyFFA-H-vyK5vEnJMghpxmRgQ8S7ELDj80uBi-ZNefXM8KlHH3qtnZnsZlIk9Fo&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQK8YH4lwLqUNCIfciqOeEcSP0OljgyOovjQTK8iHPkZCfaOG-5IeUjGkfbawiZhCHtVBd_V34zFFg&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQV9OEAdo0kORe2Nlti-CbeEJP-QOhWOe-6BMagPllQJ4Q&oe=6B1DE8AB"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/923358308_18485319604117088_2138282325333179546_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHpXzzuFsvdPz8IRvZFoqFh-DBmvYfOv_X4MGa9h86_9WvMWbE_RVxQcajcAHaqG6AViV1Q0ya0U_xYOA3ss5gM&_nc_ohc=ZCOxX57mO9sQ7kNvwFPVmlk&_nc_oc=AdrBKVz0UI_WcuD3wX-awEf-S3T5G2tjLPDsOmQO26Q5sbd8G_JEx_4_8-ZNW-gfCnI&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLP09DT43LCpFDoAAoAh7zl-sLklLYCoG1Li_1LJQSfwmWzOV2U8Cmod1UXSkttzvf4XD66brEYOA&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQU9SbBegXjxRvGD44CBpXwSOWdugtu77-Aeo193s5K35A&oe=6B1E20EB"
    ],
    "metricas": {
     "curtidas": 108,
@@ -421,7 +442,7 @@
     "alcance": 1586,
     "salvamentos": 41,
     "compartilhamentos": 10,
-    "views": 1883
+    "views": 1884
    }
   },
   {
@@ -434,7 +455,7 @@
    "link": "https://www.instagram.com/reel/DgGQ7n-oULa/",
    "legenda": "Vídeos com IA? Link na bio!",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/903362278_2044046469618813_4657181975197379952_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeGjmRmNxfbE_hxHuqLHznsK0kM-fTV9IC7SQz59NX0gLp771tc7uLZ8gyZGGJlfHe5UbFCSlgINdsEMXUJNJEmx&_nc_ohc=tPBlKNn_blUQ7kNvwGK9j3b&_nc_oc=Adoc2tA5K_6eFMQMtZlKRTF-T2tLj8zBYd5F3-0tTakHJGbohBI2Mp4NoD4loDPUPE4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKXkxzchdImfEWwfNdghu844JSmpaJVAbb3PQKpaXS8KVHshYGzWlXqzoRA4CcWe41jqGxxefXmRw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWaReAbnT_TdH44uYJQQpJv5b31i7jKNYba40ap_eVYQA&oe=6B1DBB23"
+    "https://scontent-iad3-1.cdninstagram.com/v/t15.5256-10/903362278_2044046469618813_4657181975197379952_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeGjmRmNxfbE_hxHuqLHznsK0kM-fTV9IC7SQz59NX0gLp771tc7uLZ8gyZGGJlfHe5UbFCSlgINdsEMXUJNJEmx&_nc_ohc=tPBlKNn_blUQ7kNvwGkAJbH&_nc_oc=AdpL6TUHyAwdeCKU7MYsi_2TwvbvA0gyhcWnv6ecMbUkYzoMJhUHHj_YA5iec9cidW8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQJJ95w2Y5HXIYqsQqzwNBFQb34KuN4axIDjpsLlnyIbedJakIWjT6Otau-ysd-fpZaA4OXWPwQADw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWgh376jXE65pzk97MR_sMvzu1dtYLp3zMh2QcweLnsKw&oe=6B1E2BA3"
    ],
    "metricas": {
     "curtidas": 1,
@@ -455,15 +476,15 @@
    "link": "https://www.instagram.com/reel/DgGAFfUomYl/",
    "legenda": "Quer aprender a editar videos com IA? Link na bio! @brunocostaft \n\n#video #videomaker #fimmaker #ia",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/923666054_18485165347117088_5351045224488348270_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEHy9Odlo9DTrJcsPgllfkNAP2bXi1uq74A_ZteLW6rvi7ZubkAXuYuNkUnvjBFxLpCE60Qyjo3ck1S70ySPR6q&_nc_ohc=45wpw86WbKcQ7kNvwGCQI8W&_nc_oc=AdpZavOaOpncMytbFqFlac07bkGyEpg4RdWz0uTEQUv-uvjPSTm-k_QDJ9kgHesADao&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQIL1JqiIciGHJRlv2LAnwBpurM-Pixoa6IQpPD42QFui1QW6-5faG4d-dKQcVc-vqR4HsUlsWps6w&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQU6s2kaLZXNKIWwBfBhRcB5kd39cc-SvgJEv52YPKeWiQ&oe=6B1DBBF5"
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/923666054_18485165347117088_5351045224488348270_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEHy9Odlo9DTrJcsPgllfkNAP2bXi1uq74A_ZteLW6rvi7ZubkAXuYuNkUnvjBFxLpCE60Qyjo3ck1S70ySPR6q&_nc_ohc=45wpw86WbKcQ7kNvwHFkeqF&_nc_oc=AdoEArtB__xLZlKHyaVvyovzBFQaaWLU2lKJdhK8GTlkHdL1kuTvSByV0KfuIFykjvM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLOirGuYb3T0hvr-ih_6n-VdgIi4W0XCqOwddtvwc8v11sNepUgqSZumxtXrZAWwkAfOBg0jYWYNQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVTcAvcdixwMvl61gj0iWyjVuJEOKXdH629dHkGx5RDdQ&oe=6B1E2C75"
    ],
    "metricas": {
     "curtidas": 80,
     "comentarios": 30,
-    "alcance": 1294,
+    "alcance": 1295,
     "salvamentos": 5,
     "compartilhamentos": 1,
-    "views": 2515
+    "views": 2519
    }
   },
   {
@@ -476,7 +497,7 @@
    "link": "https://www.instagram.com/reel/Df-H51OouTv/",
    "legenda": "Olha só o que o Claude fez 😳\n\n#audiovisual #videomaker #edição #ia",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/920338884_18484627744117088_9016744588984224119_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEYRiSbuA3sGxaAQ_DVl-DL2Pg4XIZFNxrY-DhchkU3GrTSpC1uziNHjwy1Z6IExm31awjpt3WwBv21xRji5E8b&_nc_ohc=lwUAyOgo53cQ7kNvwEzjFsg&_nc_oc=AdrGEIlU0nxkdFIZOIA94CM_FYXrKdsyo0klfcM7Rh-IjxQBNbGx3TZFfx7voQwRTBA&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLA7G-iylb49CzIi5g9RtGRE4J-kDAQE29gYGgDPwEAEhRIUMtkKQZs4vxc6Rh1UZj8vNrRxas8WQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVF-2LcQqfLmZ8vHfIhj7R5escbqvwIYtfT50WRxdyllQ&oe=6B1DBC0E"
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/920338884_18484627744117088_9016744588984224119_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEYRiSbuA3sGxaAQ_DVl-DL2Pg4XIZFNxrY-DhchkU3GrTSpC1uziNHjwy1Z6IExm31awjpt3WwBv21xRji5E8b&_nc_ohc=lwUAyOgo53cQ7kNvwENlH7-&_nc_oc=AdrEkvyBKT3q4xJTFXEp-lzw2S81cq-39aQJqZXPpCz-m4EFDIh-5XZ26gbaFUOaVm8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKiWOEiV-zRIsRa-Cfy8NkIJr-Ru_OxzThly934Rwf03lHS1lpkeYqZ-ShLh7feRu5Ziumm5Lx5Bg&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQW-JmqZBISbALhAMTqh7hqwzPwpNRXwtTTR2A1Q6qZ61w&oe=6B1E2C8E"
    ],
    "metricas": {
     "curtidas": 35,
@@ -484,7 +505,7 @@
     "alcance": 895,
     "salvamentos": 13,
     "compartilhamentos": 9,
-    "views": 1205
+    "views": 1207
    }
   },
   {
@@ -497,7 +518,7 @@
    "link": "https://www.instagram.com/reel/Df8R5ryIKOr/",
    "legenda": "Esse Reel tem motion do começo ao fim e eu não abri o After Effects 🤯\n\nDescrevi cada cena pro Claude e ele montou tudo no tempo da fala: o texto 3D, o celular, o som.\n\nSe você tá começando e quer entregar vídeo com cara de estúdio, comenta EDIT que eu te mando como funciona 👇\n\n• @brunocostaft\n\n#videomaker #motiondesign #edicaodevideo #reels #inteligenciaartificial",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/916772121_18484507534117088_6533435284159076181_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHEruT9Hzp6L-krcUKo5KW_EQ1ciPKdJiURDVyI8p0mJZhgUqN8G-TmUJN0PELFENyt_LPs5cu3iWo99c7shCzp&_nc_ohc=E7Djicx1sikQ7kNvwHrAzhx&_nc_oc=Ado3_MbbK_zTmy39yoYcVO40BALogsAET883ptQ4TRVapi4LRAVQrattJfo_eHlS-Eg&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLBR3FWEfXoWQhMhUVphxwu5318mQlfB59qyWgdRNdsHdmhMkDdvx5f8xZC7kJyQLey7wr2bd_mcw&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQV9BeQQsWbBsl8TLGMsNQBkwGKipdAWcAgzqjhWmsFMkw&oe=6B1DEB62"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/916772121_18484507534117088_6533435284159076181_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHEruT9Hzp6L-krcUKo5KW_EQ1ciPKdJiURDVyI8p0mJZhgUqN8G-TmUJN0PELFENyt_LPs5cu3iWo99c7shCzp&_nc_ohc=E7Djicx1sikQ7kNvwGWXAGZ&_nc_oc=AdoEWqrkfhcG9SYBT-8TlF-BlIVq72KfvmfXYhUdSeyVAtHIG91rTZc3TLwWCmE2Hqc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQJnpvSwIlAhR6ACpkblYqy6lF5wTKuhRYVrI8X7vKMo6V0B2CHuF8N2fRZ1mDVCGMsWxgPBWsZycA&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQWSXCQyU3zZWiMHK8uzn919cVJ5L5KVhkM1_kmyBO7oaA&oe=6B1E23A2"
    ],
    "metricas": {
     "curtidas": 5,
@@ -518,7 +539,7 @@
    "link": "https://www.instagram.com/reel/Df7d3idIw9T/",
    "legenda": "Esse vídeo eu não editei. Quem editou foi o Claude.\n\nAté pouco tempo atrás, um Reel me tomava horas. Com vídeo de cliente era pior, e sempre ficava algum atrasado.\n\nUm dia eu pedi a edição por escrito, como se fosse uma conversa: “corta os silêncios, coloca a legenda com a fonte da marca e abre com um gancho forte”. Errei bastante até aprender a pedir direito, mas hoje é assim que eu edito os vídeos dos clientes do estúdio.\n\nJuntei tudo o que aprendi no Claude Edit, um curso do zero, e ele já está no ar. Não precisa saber programar.\n\nComenta EDIT que eu te mando o link no direct.\n\n#edicaodevideo #videomaker #reels #inteligenciaartificial",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/910381216_18484460755117088_3492250632530400378_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH3ub6vQnw3bCf_YQcMBLCl6Ch7rdglSwfoKHut2CVLB7B6HD5Yhg_ohEAde2jHzmWMV2ReSjq_2HmFNo8UT-RM&_nc_ohc=v-KHoBDCorwQ7kNvwEQxU5L&_nc_oc=Adpjc6gvTaEVZ9px5CJJMftwQbOHQ9k4MEhMDkZCukh81475sKG1q4bQT_Z06lCOoBA&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLgU8sKPdfR5_2NN7Z8nbQmqRDWs-1peDNuBbo4A37r0ttnHhZX4EkpQfYaRIyfjceGt1EJ5PYN2A&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQW3eg9Id7QAjVsOn52Ww_jp9K74CtlOaCnTYPx6VoI5xA&oe=6B1DE5DD"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/910381216_18484460755117088_3492250632530400378_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH3ub6vQnw3bCf_YQcMBLCl6Ch7rdglSwfoKHut2CVLB7B6HD5Yhg_ohEAde2jHzmWMV2ReSjq_2HmFNo8UT-RM&_nc_ohc=v-KHoBDCorwQ7kNvwFKcp9R&_nc_oc=Adrmvog-bkHp4CoWiPEu7XMkdqRrgG9a90L4vdjbvhBF9cQ4td2zMz1CkRI3H8OA8Nw&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQIF0opVZTYdodW1LdK5OPMf5eSTHlRs9esFnzAR-Kx1WgGH7wUGYyvBANuBkKQzrNDgKvoKy6e7gw&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVfn4aQLg0oO6MsDx_9ia2GGbwKAZIbIhD2EI3OVtP2Lw&oe=6B1E1E1D"
    ],
    "metricas": {
     "curtidas": 19,
@@ -526,7 +547,7 @@
     "alcance": 379,
     "salvamentos": 2,
     "compartilhamentos": 3,
-    "views": 540
+    "views": 542
    }
   },
   {
@@ -539,7 +560,7 @@
    "link": "https://www.instagram.com/reel/DfvOP2Goj9u/",
    "legenda": "Trecho da aula ao vivo - Audiovisual de Elite ⚡️",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/907515312_18483565291117088_7233924776039235254_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFqPiq9h0lI_8pm3HxsBIcoyF2WHzQyKyfIXZYfNDIrJ0t_aNoSpjhVE0I5bY-1O2OOKPJO067kLC6GlmExVcdA&_nc_ohc=L5swjzuz9SUQ7kNvwGQ1Wkf&_nc_oc=AdrBjHRSRJBmxzf2Y8y0hm6w3HOGyXOIuI-K8YenzyQB5JhNgyjSLKyGrgQnOx010CQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLopdGoEXMACheOgK2y1vCji4v5zVANEtK_vplB4S3erBRfT25Iq29H7cttXeFTfk2i5W8P2cSgkQ&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVWlwkAGVbUKyLhArZcKUf7HQ6n9VGfHRE_1U64pZHLrA&oe=6B1DF0F1"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/907515312_18483565291117088_7233924776039235254_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFqPiq9h0lI_8pm3HxsBIcoyF2WHzQyKyfIXZYfNDIrJ0t_aNoSpjhVE0I5bY-1O2OOKPJO067kLC6GlmExVcdA&_nc_ohc=L5swjzuz9SUQ7kNvwFJmKIx&_nc_oc=AdqeRguwCt4TgyCYG3n9qmJ9UIbzrMYjv8ZxDoqVUMThY96BcGTsdloLa48V2xu4iEA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKVk3vFw_u9eYOZ4bRNdy7L9yp0RzXGl4WGPFSXehOSP8vzWrd2G3FrjMm-71ckpiHtHNYLdUykQA&_nc_ct=FQQ1Ciw8FQoVDgAAAA&oh=00_AQVEhmqaimqDPBhBnl85cBSFVcAbL6q3zyP_acgqSPBhxQ&oe=6B1E2931"
    ],
    "metricas": {
     "curtidas": 5,
@@ -560,15 +581,15 @@
    "link": "https://www.instagram.com/reel/Dfk3xYmiFjl/",
    "legenda": "Produção de DVD - Caique Costa | @bcprodutora.mkt • @gm_music.studio",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/890717037_18482752108117088_6722031988046891539_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH9n55o_tLh5JymkNmRfZkU3jaOn1Rx9qPeNo6fVHH2o54_iM_ndzGXngGHQtzgms8eaKQhn8HfTycabvUw3yEy&_nc_ohc=t31YujQvdwMQ7kNvwGXyNgr&_nc_oc=AdpfyJeWSy6WuczcwkuL9sMzQe2nmqyiY4y9zkP9Ny6reK1UxKjktpPazJyOHlJDjZI&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQJZKVeUlqwhHHK9dPkbszA6yws4nDbBaPRFOi4tTs3rQVwSfdxaNSh0ShfE98txtUG8EgQckup7-g&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVr3Jyd3PpJesyn3ecd3OSVTzXPq5R578ywNOUz41hR1A&oe=6B1DC876"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/890717037_18482752108117088_6722031988046891539_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH9n55o_tLh5JymkNmRfZkU3jaOn1Rx9qPeNo6fVHH2o54_iM_ndzGXngGHQtzgms8eaKQhn8HfTycabvUw3yEy&_nc_ohc=t31YujQvdwMQ7kNvwE90q2N&_nc_oc=Adqi9FPoJlD5-FoA_l08zPzcpmGj_akMWapu7TfBZhWL2aFCypJPoowSt29Yn9Lgo9Y&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLk_SI5WU-tthykJiITGEtda2Tjm131vBaI5lBHHknwGt6DkDORg27QN4EOCH_5xvlG4g6hspMxuA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVHiwxp23TPuHV454fAD7_cHnHf7sAvehgXyXei0mxNHw&oe=6B1E38F6"
    ],
    "metricas": {
     "curtidas": 184,
     "comentarios": 77,
-    "alcance": 4684,
+    "alcance": 4694,
     "salvamentos": 3,
     "compartilhamentos": 72,
-    "views": 7229
+    "views": 7230
    }
   },
   {
@@ -581,9 +602,9 @@
    "link": "https://www.instagram.com/p/DfgSFG3DopI/",
    "legenda": "Vou falar pra vocês... eu amo meu trabalho 🎬\n\n📸: @lyancennas",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/882622403_18482396746117088_3129306830369281797_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeERwdJKaoaLybeSbZHp_VZ4MSo6ddCCb7gxKjp10IJvuBi5xnWI4zcO-78J53pw-3S7ZyQ13a_UwYUGNnQKk1D3&_nc_ohc=Ip8YLABpyocQ7kNvwGT5ybH&_nc_oc=AdpmIir1y77fljjVAOvKkCYbZpq8kGvoH0jsTh5pGNFpZ6we3BgaI6-4TywXybaB94g&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVpJBUvAABQmPRBSxsmou2DrzjsTebLzOif-e4SZhWtCw&oe=6B1DD5C1",
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/883201751_18482396776117088_7263816976191957819_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeE_I3NQc7ACv254O-8Mre6W7p7SztCPzoHuntLO0I_OgRUxB4AcwZeANSvaVTh9vKUMHJE0D5RBgyZ8mDOGoSV9&_nc_ohc=2h-7MRs-ktMQ7kNvwGSM7V5&_nc_oc=AdquZU9oWVizydCkAfuEZgtqZFFScR6yyf1VF_Jp8HLpQ2LGXLVNz7mewTJsMA4jCQw&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWUA-PfioMGRp8tqTKOXBdp868EY5p928nbe4OUFCG-5g&oe=6B1DEF82",
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/860038896_18482396737117088_3475219547360782888_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFRNDY4njRwKIxGPHaB-S9mTQ7c4gZNOfFNDtziBk058TGtjXEhs5MlDJHgyOo7Cv3HkoM2BUCVhFpVq6BjtldY&_nc_ohc=o72ST864ql8Q7kNvwF6FrBT&_nc_oc=Adr_H7lVODckEo31lz6v8eZeRfVl2xPFyidOiGjrj6VMXWN4xZURy0b0kA8EFw98Xuo&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWms6tC_Hwxeqc4qQFKf9aIP2awqiooJCsTlQtfMZ9xZg&oe=6B1DD916"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/882622403_18482396746117088_3129306830369281797_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeERwdJKaoaLybeSbZHp_VZ4MSo6ddCCb7gxKjp10IJvuBi5xnWI4zcO-78J53pw-3S7ZyQ13a_UwYUGNnQKk1D3&_nc_ohc=Ip8YLABpyocQ7kNvwEsF9v8&_nc_oc=AdqckAGwwGxhD3F-vyf4DhIyDs1nx2TgkyOFBSHWHfCAMmhTcvR9aNvQciKsNaUwH5w&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXJyLuJbgcD5ghUPpLD3cNytrXiAXC4rsuQUFLp2_JAbQ&oe=6B1E4641",
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/883201751_18482396776117088_7263816976191957819_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeE_I3NQc7ACv254O-8Mre6W7p7SztCPzoHuntLO0I_OgRUxB4AcwZeANSvaVTh9vKUMHJE0D5RBgyZ8mDOGoSV9&_nc_ohc=2h-7MRs-ktMQ7kNvwHAp7PZ&_nc_oc=Ado7Dwm_ABySUdjmCTFlBOF9JMjISlfRh4FI_c8Af-9lc5xhfOCzCew4rHIDCyZ7IIk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQULw01HGl_Vv1RG6gcCpxEJo_24yxYJbL_Ho3Q4rN9bDg&oe=6B1E27C2",
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/860038896_18482396737117088_3475219547360782888_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeFRNDY4njRwKIxGPHaB-S9mTQ7c4gZNOfFNDtziBk058TGtjXEhs5MlDJHgyOo7Cv3HkoM2BUCVhFpVq6BjtldY&_nc_ohc=o72ST864ql8Q7kNvwEIByfl&_nc_oc=AdrS6Ua3wDnct-H6BEOzgJgnirx9P-tiij5lPSAW47nKplHbG6r8zbW8CujaDhVxXkg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQW4qR3wr9tL3QZqwcnGQq33rhPN8dKMkrc6qHBHFibYXg&oe=6B1E4996"
    ],
    "metricas": {
     "curtidas": 73,
@@ -604,7 +625,7 @@
    "link": "https://www.instagram.com/reel/DfasE_pol82/",
    "legenda": "O feito é muito melhor que o perfeito!",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/880208876_18481953085117088_8557023870404199159_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHOEOYwDbbPySRnXVqL2vwKco_SHzXQqyJyj9IfNdCrIgyiZwv0iE_iKXfXvZ0fEx_8iJNNIkmO61utqDb1qTX8&_nc_ohc=6T0wtJ7sVWsQ7kNvwHufeg6&_nc_oc=AdrwUlyDlK67G5bn9Xm8dj5QExa7IGfMqmU12vJC4hcO77hzis7pcwVDckpT9uiePdY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKPpSL4YMQOj1OMA1i-KqLg975IXIXJeAy18jBbQoHjg0Akkq6mfO-QaeD8g9H8BfSflp1YgLsKew&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQU3FaAzZbB9l5FEwgD1QrbROl1Ojgpo563s4dyes5Mtow&oe=6B1DDECC"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/880208876_18481953085117088_8557023870404199159_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHOEOYwDbbPySRnXVqL2vwKco_SHzXQqyJyj9IfNdCrIgyiZwv0iE_iKXfXvZ0fEx_8iJNNIkmO61utqDb1qTX8&_nc_ohc=6T0wtJ7sVWsQ7kNvwEouHhh&_nc_oc=Adrz3wHUNXH44laJy6SuEsPb9bHq7RfBTf8dRTAtb_HmOqYx0QMOK2Pkc1Z-F2kB2os&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLUjx7pNUJjML6abLYi8iwbsQmoEk9_ccjMg_b_5szaWG7PZFSQnclBe2ksfZ1skB0etBwV2uJNvg&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXVjsylReXN_dXgrHRT_ANc_Hx7gaLinnpsV4elf1RDNw&oe=6B1E4F4C"
    ],
    "metricas": {
     "curtidas": 0,
@@ -625,8 +646,8 @@
    "link": "https://www.instagram.com/p/DfNyd63nzLV/",
    "legenda": "📸",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/882451895_18480938083117088_2994405728571466896_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGcCKbqEVXr7TWJRChXVIxp4vWW7fbT82Li9Zbt9tPzYubYgbkdCMLgBOeca7Z88JIaGtkJ8oPkEtAl8vOyxKPT&_nc_ohc=Df2PdHh1_dUQ7kNvwHnEkR8&_nc_oc=Adqc4Inh7QuHR9L1efbPzuIBCOCj4qE0kXAX5iaMdCtHoHgutatc0EbiyMt_syXMMdA&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV3s2Hz9nGwoQl6jcgsqJKPdt82dgHwrQUCVA0NQPoU0Q&oe=6B1DC4B3",
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/872247190_18480938092117088_4830384043699708763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHebFdHN3EcFfZ6FIpNuUce8aQ41GDYPyTxpDjUYNg_JCnIionUDvT4tytXfU1WFZhLqundbe2oPkLO46BNbczm&_nc_ohc=gt_35q7WFRMQ7kNvwGVWyCS&_nc_oc=AdrWUhBEh0Yz7DwFLFBwxEBHCvi2_hQjHqI728KCWDRWuNq91h-qSGEwjhWd1qlWoUc&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQURn4BCXMOND7ZFeMu4qWGnssE-ACEN-nc77cw8fWihnw&oe=6B1DD894"
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/882451895_18480938083117088_2994405728571466896_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGcCKbqEVXr7TWJRChXVIxp4vWW7fbT82Li9Zbt9tPzYubYgbkdCMLgBOeca7Z88JIaGtkJ8oPkEtAl8vOyxKPT&_nc_ohc=Df2PdHh1_dUQ7kNvwE9NCkC&_nc_oc=Adq1p60Q3ghrouEsOBIh_rPzs-ctMzcQh3F-afQ7wsV0uWaFQhWNZZFqZ3xcI2_5ejo&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUQwDy4GaC6WqxS5SBMAbpvEeOqu8h-Z0EG3oPnKd1_1A&oe=6B1E3533",
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/872247190_18480938092117088_4830384043699708763_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHebFdHN3EcFfZ6FIpNuUce8aQ41GDYPyTxpDjUYNg_JCnIionUDvT4tytXfU1WFZhLqundbe2oPkLO46BNbczm&_nc_ohc=gt_35q7WFRMQ7kNvwGeL2rn&_nc_oc=AdqfSXCyMNuO_xk2wLvV74q9big8QXivKMBsSNPT4qCghIVj2VJDe_J_vdK6y8wRZ2w&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQX9PywvW7FHQ5UbWRXjcdJnMKUYX6qrPFSc0KBCY4o4Sw&oe=6B1E4914"
    ],
    "metricas": {
     "curtidas": 66,
@@ -647,7 +668,7 @@
    "link": "https://www.instagram.com/reel/DfK-REoI3t6/",
    "legenda": "Fui mlk",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t15.5256-10/838644904_915460501521052_3181982508901427689_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeG5tz5AMfcnpzWt-SFOoFlZvql64-BswQq-qXrj4GzBChR-fALTXYvkunIh9wkHyd-a2EvQJMS8hrvVL7WPumBR&_nc_ohc=DmtSrZ9cXTsQ7kNvwHS6JrA&_nc_oc=Adq4U1CvxiSgU7yTcqYHTV1syAbQpH__JAz_WwqgP5rtdS5mS4aXtO7hlMHY7iMcMvY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQK2MzxLW5Fdfqk5P6gu4dvbUYhzu5s3o2GeYLZO5sbOM-1PZ0bCkqR8PTRtonlUVs7fInkQhS-ToA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVzthb7ZNpSY9G8sm4OwHmkr-KRDNVuC95b7BEfLYuLtA&oe=6B1DC378"
+    "https://scontent-iad3-1.cdninstagram.com/v/t15.5256-10/838644904_915460501521052_3181982508901427689_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeG5tz5AMfcnpzWt-SFOoFlZvql64-BswQq-qXrj4GzBChR-fALTXYvkunIh9wkHyd-a2EvQJMS8hrvVL7WPumBR&_nc_ohc=DmtSrZ9cXTsQ7kNvwEzjj5c&_nc_oc=AdoGW3qzhUTtu_60S06KDtvCf8N85BsRSuI6vo4ipzkH6GmsaI9jRvEghgNgorNCg4A&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQJuisoDkPtNShBGSLTHpXBddT0OvVxVfi_OsVkU9QhvglQU8k9-kY46D3sQSZMgoPkVZmD1rKutCA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVehf1FZdAE_YkA8pceonZg0Z-M_DQa1SNlJ1XZlrC2gw&oe=6B1E33F8"
    ],
    "metricas": {
     "curtidas": 71,
@@ -668,7 +689,7 @@
    "link": "https://www.instagram.com/reel/DfEDvuaO0if/",
    "legenda": "Fica a dica",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/870393486_18480134428117088_3195732684472944692_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFvU430ZFdYrtctJpRCR3g4lSubkUfvKTiVK5uRR-8pOOUB6ZEj8Brn5bM9a09uvDmm4TxzHgEqNCosPvC2J2c0&_nc_ohc=XtEph2YZ0nAQ7kNvwHIWG3e&_nc_oc=Adp_GvBVVofZ2jrHYlJ44eIYK9nFgeuTnuiMSu3uuRIBJxPiaYeZapbejwNJeLM23ko&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKGebuMz4vnNG9RlBT3eEsZobjqBc6PbwLqF5bmgKAAAO5nh27FXrcO3F_iB6SY34eCWeOIbkL6AQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVu1xBnFD2uKjOQXNX54L7rcxvNUKSzUb6pEAYS6YM5Nw&oe=6B1DCD54"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/870393486_18480134428117088_3195732684472944692_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFvU430ZFdYrtctJpRCR3g4lSubkUfvKTiVK5uRR-8pOOUB6ZEj8Brn5bM9a09uvDmm4TxzHgEqNCosPvC2J2c0&_nc_ohc=XtEph2YZ0nAQ7kNvwFop552&_nc_oc=AdpOilnuzlmExMPDCyX9PJKdP0dvdLmWrTXG1vxStDuJhexz3fMUVDYRL40QfVNaszo&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQIOcCzfllaKbiIwGSRFmW3KsGoXg4hdTb5nJE9NCMQDlHLuJebT3CqU_q5qHNFbNFlWz_c8tGayJA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWbLECIDvU0hcA8QSDVKLzai47iIo6OPvyMFK6Ejlueaw&oe=6B1E3DD4"
    ],
    "metricas": {
     "curtidas": 9,
@@ -689,7 +710,7 @@
    "link": "https://www.instagram.com/reel/De-xxcJOkAl/",
    "legenda": "A única 🤕",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/871204957_1645092243673513_8970410772477786140_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFr5IGl1T6wZBf69F8wr5WlCGGJkPvrPxUIYYmQ--s_FUaO1QwhFpjhO3BMV8NqE89Ek0AwtAEol0P8j0Dx6Gji&_nc_ohc=OglCk6LSOxgQ7kNvwEVFaRn&_nc_oc=AdoSNkPtXkFi6p-MEjQZ-HXDYe0fp-4sTOu_pNYPdFjU7C-Hf319-MjydNy643lSbPA&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLIgEZDCLaWquDKLQdIRgXqMCZ8GedwTr51-i7ApyIR6SL5OuQ3-f-MlPKnsGq5uM54tNk1TXx77w&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXD0cgjMxIurWXg5YUGhX99-2o20TNXp4fOhRQuYNNC6w&oe=6B1DE72D"
+    "https://scontent-iad3-2.cdninstagram.com/v/t15.5256-10/871204957_1645092243673513_8970410772477786140_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFr5IGl1T6wZBf69F8wr5WlCGGJkPvrPxUIYYmQ--s_FUaO1QwhFpjhO3BMV8NqE89Ek0AwtAEol0P8j0Dx6Gji&_nc_ohc=OglCk6LSOxgQ7kNvwEaeuQM&_nc_oc=AdruqZsvfUSYC2MkDMovQ5cOCxqd9vzsUfOlOst5HjPr_Wa2riQ6HsmXIy_aKsgYy0I&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLUosWvT4e_LjHUkHL2IhxWYU4k42KNFCSY8bUFM1OxtzNY0HAGGMgUezKcwbkk5oDeJAjk8YL0ew&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXK7n1p2SOfohm943Bop81F0E0HZWZLFLB9bnIOmNX0ag&oe=6B1E1F6D"
    ],
    "metricas": {
     "curtidas": 291,
@@ -710,7 +731,7 @@
    "link": "https://www.instagram.com/reel/DenMZvbIqGI/",
    "legenda": "Esse chat..\n\n#videomaker #audiovisual #filmmaker #mobile",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/852298390_2284808095755465_5314668464951223171_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHHBeRjzAYKXvc1mJnsjbOYG1sDiiHfUDYbWwOKId9QNhGKTvl2FSubQRXgb_ReZcubRouTQ0fx4QvpEsTVBC8i&_nc_ohc=YI0ehbdtsbwQ7kNvwHilPIk&_nc_oc=AdpN3fUTy3I_W5UA5nGazqRLhYcQ9CWrIZHT3jpuXNN_lAs5djy0TKerFLGczb6bNeo&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQIFGTex2OWf6CrhVPnYPPOBpV_g657PXsFcl4WW1z0zqfGC81RuZA8KvJV6cfUSzQ3Uny_1jUI75Q&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQU4DAeFjycG5S4DpcA8WbzXD2RUndRlf1oNrj8xzWKP_A&oe=6B1DE0A4"
+    "https://scontent-iad3-1.cdninstagram.com/v/t15.5256-10/852298390_2284808095755465_5314668464951223171_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHHBeRjzAYKXvc1mJnsjbOYG1sDiiHfUDYbWwOKId9QNhGKTvl2FSubQRXgb_ReZcubRouTQ0fx4QvpEsTVBC8i&_nc_ohc=YI0ehbdtsbwQ7kNvwHYedQy&_nc_oc=AdqqlmUqCo4XyiJcbQEYEDfrCgH1k0czCnhI6rs78ds2TsWb5Y5LVxWT8d9yo8wlzrQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKuAD9u9KJhKl0lQQuTH0mznlO2H7wBMYEnK_KSnCQ5lB5z27ytglLdY72tZNBuVMTbDb3iB7T_3Q&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQU5i1yE-vtVPGvYdDOeAvSnGR68ZBokEUKbkagVaFUIyA&oe=6B1E5124"
    ],
    "metricas": {
     "curtidas": 40,
@@ -731,7 +752,7 @@
    "link": "https://www.instagram.com/reel/DenGtUrIjt3/",
    "legenda": "Profissional do audiovisual tem que saber vender, pq deixa de ser profissão e vira hobby 😉\n\n#audiovisual #videomaker #filmmaker #fotografo #mobile",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/851129305_18477826489117088_5490132969618626019_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEiDDgV1DKHP5-woVCY4UXWQOLL8qukVv9A4svyq6RW_x7Lmgz52xpm5lf8GTFHRkm_y43DZnvP0aUZyWQLX8jF&_nc_ohc=ItvTStreVS4Q7kNvwE56D_G&_nc_oc=Adr0ia9nVI5oi23FqYOw_vbTzbYO6_MloUx0dttOm22vI0iE1psjrH-8KYnYzXxpAFg&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQJ3pUiSq27rSZsxW1AgSVsp_tyv5jjhVF75DykesBRoU99VbNfwjB1gfZSOWTkoKlCCEahu-mULXg&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUxgRHuo_smBPxoQv2GsKpqPwuLoAa3RDhKNvdE85jL4Q&oe=6B1DD614"
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/851129305_18477826489117088_5490132969618626019_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEiDDgV1DKHP5-woVCY4UXWQOLL8qukVv9A4svyq6RW_x7Lmgz52xpm5lf8GTFHRkm_y43DZnvP0aUZyWQLX8jF&_nc_ohc=CzA1TwkcXaYQ7kNvwG75nDx&_nc_oc=AdpQb0pMJbosYZnh9o5ibCPf5YgMt9Tn5H_oXJVw9Skiqc3peoMZ-BbWw6UT933SlUQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLgoC9_htL6BF44fXEQiJrOM7YrgHQBujMOeWM9iP-arslN0pw4LeMto92QLDPQTp7EaldejOk5MQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXODYCzOMvnemFlEb3vOCqgN9_TuyucX_qdQbyDPjRvhw&oe=6B1E4694"
    ],
    "metricas": {
     "curtidas": 84,
@@ -739,7 +760,7 @@
     "alcance": 1887,
     "salvamentos": 10,
     "compartilhamentos": 3,
-    "views": 2414
+    "views": 2415
    }
   },
   {
@@ -752,7 +773,7 @@
    "link": "https://www.instagram.com/reel/DekIz4UIauc/",
    "legenda": "Concordam ou não??\n\n#mobile #camera #fotografo #videomaker\n\nTexto do @arthurrodriguesoficiall",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/848412644_18477589285117088_6820603046584215526_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFY331JOIiBsPjU96Scek4EbytNFA4ddkFvK00UDh12QSam4lwzbHbnL7smcPbZYf2kwy-IwnbYzKUg2Shbkcwy&_nc_ohc=el0bX5T_DQ0Q7kNvwHlsUqf&_nc_oc=AdryHmoj2xSq6gGMtzmBROUaJmXzYBp7p8VlSKIWKjLKivDsf7X3PazjXRqaRNzLbzM&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKMee8w_m693Sg5O8iGzq1Z9kAlDIkC4w9ISOiskRl5JUaY_dcAvT810lePAnzQ9TP4iJzE52tr8Q&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQU8rexF6hfL9DxT-W42GHdTGCsZ8fdrXwPcA72rO8dgwA&oe=6B1DE071"
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/848412644_18477589285117088_6820603046584215526_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFY331JOIiBsPjU96Scek4EbytNFA4ddkFvK00UDh12QSam4lwzbHbnL7smcPbZYf2kwy-IwnbYzKUg2Shbkcwy&_nc_ohc=el0bX5T_DQ0Q7kNvwEigfGA&_nc_oc=Adp-JhPbGT6T8gBHBHPU26_iRyYqwBWiY7GYS6np5yuBwNceMEPlnhcyCjQrBHxIxPk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQIPyrIowTvxGOGe2ATNWqLnzGe42pDmh9NyAAxLrDNSLl0BBbZleJMh2fWug7TD_MqY7HQlye3oIA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWNa4uibamHMjN-YrVrzH4th11CHb7mfTrglcLJJx_BNQ&oe=6B1E50F1"
    ],
    "metricas": {
     "curtidas": 1135,
@@ -760,7 +781,7 @@
     "alcance": 16489,
     "salvamentos": 152,
     "compartilhamentos": 253,
-    "views": 19315
+    "views": 19316
    }
   },
   {
@@ -773,7 +794,7 @@
    "link": "https://www.instagram.com/reel/DekEcAYo0zt/",
    "legenda": "5 câmeras Sony para você migrar do mobile! 📸\n\n#mobile #fotógrafo #videomaker #filmmaker #sony",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/852866334_18477582517117088_2142701536054430902_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFpX5vUe18lX4jF3maaSEISup8BNEB3mni6nwE0QHeaeFRDx6mbKZ3Io3iPr9ySYRS8D0zrYGZHV30QGub5fL6Z&_nc_ohc=t0I8D1Q1toIQ7kNvwGgFAje&_nc_oc=Adpoac8fvRGiDuIH92xCDJyVSp40HkQM-fw--yowMUTJCjZihahSA8kdfKyac7LzqAc&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKLa0nU9GkXTPro5Riz8AL5n2I8bN7kv2eGXo45u4aWTQobiOw3TwXLHx9-yEjXEUaHmPBYEIIXFQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUAEWFuE50V_8vG0Tojp-DKULmL3XfUISAtPkx8x7Nh8Q&oe=6B1DCFD4"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/852866334_18477582517117088_2142701536054430902_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFpX5vUe18lX4jF3maaSEISup8BNEB3mni6nwE0QHeaeFRDx6mbKZ3Io3iPr9ySYRS8D0zrYGZHV30QGub5fL6Z&_nc_ohc=t0I8D1Q1toIQ7kNvwFSHreJ&_nc_oc=Adq5prYjuf12nupqokboqeRF-EtWrO8XNHxa6f6_6DQHTT7tBlGrWxMYjw0N91myHto&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLtFlWkXSZw7OJeytQnubRULxkf_lTYfwdoV25dBG-UWcbxAdn9nOMk43n1XQXb_6ybPOXWiP5f6A&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWmNENhP0ug96APnMIJ2yr9pqnXBfAtHcLOqYDcozwcqQ&oe=6B1E4054"
    ],
    "metricas": {
     "curtidas": 204,
@@ -794,7 +815,7 @@
    "link": "https://www.instagram.com/reel/DeiDshCIF00/",
    "legenda": "Bolacha? Só recheada kkkk\n\n#videomaker #filmmaker #fotógrafo #audiovisual #câmera",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t15.5256-10/850588045_29022151734085865_3227997201075916400_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFML4mm8qlN_nvjYKvPwO7Jugy1aYydLKu6DLVpjJ0sq5AOC5ng4luumT87ZgElPfbPZCxPylN90hb0f_N4R4Cr&_nc_ohc=90mBWqSPpZkQ7kNvwHiFgUB&_nc_oc=AdqZQxsyA-q5UZImxmTPX_gCoPVI0P2wXuRm9CoDySOeNmi7WG_vtqt7ATz8x5qDzng&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLhS_eUYQwqVTjC-6No4XU8XLmxco1y1r4es-RpYVYuFcc0KAGAv98CtsezgWFIvG5VouIrWv-sxQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXN3yYT0Xvonz6nXR_ck1zRaqfSy4sVD9FgeZU0koUDUQ&oe=6B1DCEC7"
+    "https://scontent-iad3-2.cdninstagram.com/v/t15.5256-10/850588045_29022151734085865_3227997201075916400_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFML4mm8qlN_nvjYKvPwO7Jugy1aYydLKu6DLVpjJ0sq5AOC5ng4luumT87ZgElPfbPZCxPylN90hb0f_N4R4Cr&_nc_ohc=90mBWqSPpZkQ7kNvwG6D0yz&_nc_oc=AdqB7OwxYaHjtdU5EzdE1BpD8Jl5MP5h-9c3JC9gIAn6bcFzKVhDFc3la-a3gO7JM2c&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQJWw6C3DjVLPq9JpbVqjPCV6P_zvGiwIOXQ64OQZj9XLUrlWHPfg4BAUMADbY3lYQpGFZKeTZXq-g&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQV3q_85ZrV1oHB-loXAwI9FgyaovHM2iZzVvYO_3vO0-g&oe=6B1E3F47"
    ],
    "metricas": {
     "curtidas": 5,
@@ -815,7 +836,7 @@
    "link": "https://www.instagram.com/reel/Def1ujZsDOg/",
    "legenda": "Foi mal kkkk",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t15.5256-10/847870398_949816064439762_8900424333924124105_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFaf4gLYY9RUcDIODYBDjiHiaGhWYJXwCiJoaFZglfAKEwWghVcBJxMGy8XK5ebJS1TJqcnIwtQoPIDq10d-xNq&_nc_ohc=jvpNIiZ2KtAQ7kNvwFSA6Pm&_nc_oc=AdonWG0NMHlP1WM9IWXJyNIqJ6956qB053Fz4MpDM0Csmj6se-fpT0CQcY7ABbF87qY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQII8POAIkvTFgwpZZNuvxczi6ZzClks7xXaMxTLoJzZRHW6YY24bo6q-i98Ew9bSqTYVa00Sdywig&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUb469etOnZVhHtHzFWm8uYJ9qui3JkZzOGCqhECa5-mg&oe=6B1DBAA6"
+    "https://scontent-iad6-1.cdninstagram.com/v/t15.5256-10/847870398_949816064439762_8900424333924124105_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFaf4gLYY9RUcDIODYBDjiHiaGhWYJXwCiJoaFZglfAKEwWghVcBJxMGy8XK5ebJS1TJqcnIwtQoPIDq10d-xNq&_nc_ohc=jvpNIiZ2KtAQ7kNvwFzdx9m&_nc_oc=AdqYamKw_aPQn3PZqwspxDGw8c2kzaTzfwezaIQ5Cz22L7acOn50GXcFJwmUgz1r7cU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLU2mZcB0zJvkX-hl5jroPxVP2g-h1loa_KJImVlBa53AGMGr94jZ1htwVfhuxOJPGBoGFeQYtNCA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQV4-iFhwBnUQNUwIeFigBsU8AOVhjL2dFFMGt3mTOv8xg&oe=6B1E2B26"
    ],
    "metricas": {
     "curtidas": 38,
@@ -836,15 +857,15 @@
    "link": "https://www.instagram.com/reel/DeMTETAoCYN/",
    "legenda": "Sua Sony faz isso e talvez você nunca tenha usado 👀\n\nUma função simples que pode facilitar muito a vida de quem precisa produzir foto e vídeo ao mesmo tempo.\n\nVocê já sabia dessa?\n\nSalva pra testar depois na sua Sony.\n\n#sony #sonya7iv #audiovisual #videomaker #filmmaker",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/838715037_28824800617149899_3070846030803661690_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeGn6oQ1Z3vxyTPRzoLHbqcn6ZMbnVXjGSrpkxudVeMZKiaPxj1m_KWASaIpizPxXJHchkRhmeUH65sha4X9tMzt&_nc_ohc=HgDynk2m5zUQ7kNvwEHt95t&_nc_oc=AdqKLgoZLTOoF_6rOAPsHr3F11guo8EPQTmypXv--Yzl-kvbP0jeiDeo0jdfBRq1ROw&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQJqrmRQhLe5sYA-Jy2c8iFhuKKcM51l4_bdHN5-4Hw8jYsIEwB_MJLxIeRKN4cYC7-C7UvmH3Z8Aw&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQUPqM5zKPsOdov-BGeSnnZKdgXoaXBsTHX-RG6VG4TVtg&oe=6B1DD865"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/838715037_28824800617149899_3070846030803661690_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeGn6oQ1Z3vxyTPRzoLHbqcn6ZMbnVXjGSrpkxudVeMZKiaPxj1m_KWASaIpizPxXJHchkRhmeUH65sha4X9tMzt&_nc_ohc=HgDynk2m5zUQ7kNvwF0W_Bh&_nc_oc=AdouAkoult34rf1OTLJllClnItDcl7D70PuYXUoA8O5OTNQJcPETPZ_yIZVneIeCzsk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQK1Iz_ik7pWKTpuxUY7lTUMw-7GfnW569Fd4ebl4k5gtGDKzGXUQRc7r1YfRcdUR3Mqhch2deolYQ&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQVL-GbXWsdPULzjoo-o5Q8QRZexDvRGENmU6v1wH_BaxA&oe=6B1E48E5"
    ],
    "metricas": {
-    "curtidas": 3704,
+    "curtidas": 3707,
     "comentarios": 144,
-    "alcance": 64397,
+    "alcance": 64563,
     "salvamentos": 2694,
     "compartilhamentos": 3799,
-    "views": 90160
+    "views": 90196
    }
   },
   {
@@ -857,13 +878,13 @@
    "link": "https://www.instagram.com/p/DeKnjbyn9PO/",
    "legenda": "Salva esse post pra não esquecer 😉",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/837949097_18475686781117088_4862454531536507378_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHMA2DCLcc2AOCFa3g0Zgzc84y0yJI6Kh3zjLTIkjoqHYeCj8RDS-ENlarK1T4mLqTxfNFEY4y6QVuoHxJdePsU&_nc_ohc=LewmoykEp1wQ7kNvwE47jeX&_nc_oc=Adqa8jrRiRgYQKB8v0ZFk0z1pJ0XjXublUFU2gCYJeExYQ1EZVkm-9eUeGj53Fy7SHc&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXii5-hv4TRWmRpqkD6mSIM6CGdkNxj1zGcjBQS0WPXeA&oe=6B1DC0D8",
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/838804395_18475686784117088_7197374210017916287_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGo61xWjcJ0MuXAulZgQPvr2MiMuxBMsuXYyIy7EEyy5TIMiBXVOJdmDTzG44j3y37nHh9E7JnDiBfATzS3jBE1&_nc_ohc=EVjCDJYd4UMQ7kNvwGVw4B_&_nc_oc=AdrT6zzvPgWhHScDmUcukRZmq_HCoGYF-0fSb-pzixSOf8exB8LXg1xO6VjUBZLfe0c&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVH7t81T4qj6Wc380rgEQpbp7MnxRyuz5yy2zZE2Zyfxg&oe=6B1DC635",
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/837837726_18475686841117088_4441289822905879538_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEtXCyjONVouqHPJoFKTkPvQnsV4jBSjYhCexXiMFKNiO_MX1VvwngEMBVkv82qXm8i6Mcdo8OYlbEYLI6uSUgK&_nc_ohc=9hll2mlGgCMQ7kNvwECZGRZ&_nc_oc=AdrbFhyNHHmxPo4aVzM2RYlGOiVmtrbHdn5kcm3pRGhwcUu-rT6DTbJdfncFOqM9_nI&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWfZwmjs0IkAdH9ZpOhboQWzW08tUFCQWdDiWjDKAaDEw&oe=6B1DD8E4",
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/837359710_18475686793117088_7398105579421740111_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeG8SeUP0QzrEzPMJcoO4EucvrkD6yZ67zW-uQPrJnrvNVFLhxH0OkgAWrbIXdBR7iJ3PbxoCR4IMKs7Ny-n3c_1&_nc_ohc=Ak5LzT62qYEQ7kNvwF5SIhH&_nc_oc=AdrcD8B4cZEjOAzIF7NnFJbt4pa96ZrZ-_1f4S1PcyumH4KSZHntbi7toNCDPkIZva0&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVl-qIDft4pfN54k_iIXNZpXHAC5tDCpFWkIJXt65mdVw&oe=6B1DE5A1",
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/839010531_18475686820117088_6047351131740068074_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeF7UTrPq1VfJUGB4YWCxJBRVnS0KvEye2dWdLQq8TJ7ZxfuoGYnMtk3_lSKyMsk6VGQMkkuYrg3gZEbEiyj9vix&_nc_ohc=AIIimjejdQUQ7kNvwGbdjms&_nc_oc=AdoS3UUmBtDnKeLX-inLWPvf-86KiyNcVxKo2ENmfHsbduV_7D0Dbir46zU7lS4vhIU&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXuu32OLGepnMA3zG6ItFAlY7_YAtvYrMxurK9bHtXKfg&oe=6B1DD747",
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/838442932_18475686811117088_5864556815556311462_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEr4uTN35U2M6Xrp39-JYr7wIdVGcJc4KDAh1UZwlzgoMreoJZJ5BeLgc_SZTR_EmBzTVVHvepJG_L7twQ4MleW&_nc_ohc=asfv0J9IlgMQ7kNvwH2wcn0&_nc_oc=AdpLrj5LADjaatDkFxNlOWt9-wjoHEH7Vp8yElG6E7bn6nR66TgqRA6gZtWRNAx6NgY&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV6TtAsaBnVQgxGO-Kg96xVjvqWHzUwEimVZ85077_Z8A&oe=6B1DE83B",
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/839065031_18475686808117088_2191652627043663351_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHjoq18BDmywZkcburSRCPBHTEaOvOEFzYdMRo684QXNt5Idy0fd1fgWglaEo5OIUTFdbeobmpVDluJAHh2CTzG&_nc_ohc=VLMiUq0t_OMQ7kNvwEgunjD&_nc_oc=Ado3ATmlEAm3XeBMNe5FVVjYo1No_QlfRfWXlEJYY2gQ5-K2rQGcxs5ACvkXJITZdvw&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQViVH0JsQgogrzRNDezBw6bxNyJOgIwmzhKdb1aJpq4fw&oe=6B1DDCBB"
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/837949097_18475686781117088_4862454531536507378_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHMA2DCLcc2AOCFa3g0Zgzc84y0yJI6Kh3zjLTIkjoqHYeCj8RDS-ENlarK1T4mLqTxfNFEY4y6QVuoHxJdePsU&_nc_ohc=LewmoykEp1wQ7kNvwHTzn9N&_nc_oc=AdqNqd-raMsY9LnsAVggMHRwyFGabMNreacPgAQ-HDJpPoU2QXRpz9EWc733c3YCitk&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXvmCAt-1aPlXx8YWXpfIkalfNVFo7AxQBQYASvjrE8qQ&oe=6B1E3158",
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/838804395_18475686784117088_7197374210017916287_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGo61xWjcJ0MuXAulZgQPvr2MiMuxBMsuXYyIy7EEyy5TIMiBXVOJdmDTzG44j3y37nHh9E7JnDiBfATzS3jBE1&_nc_ohc=EVjCDJYd4UMQ7kNvwHZFKj9&_nc_oc=AdqKUTx0B-jimvYoRNgVdK04phhHgXv_0YVQPzhK6mIDub8jWEW87GhIh0YWfLGFdr0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVjdmi2spyuH5sczAe2xohLZKZuTenQ2etlxeUcE5GgGA&oe=6B1E36B5",
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/837837726_18475686841117088_4441289822905879538_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEtXCyjONVouqHPJoFKTkPvQnsV4jBSjYhCexXiMFKNiO_MX1VvwngEMBVkv82qXm8i6Mcdo8OYlbEYLI6uSUgK&_nc_ohc=9hll2mlGgCMQ7kNvwFWMa66&_nc_oc=AdrXyhIc1XtH07UHwQ5cp2laFRpfmX_f3HBmG1m8ujbcjNomrquqIAQdKU0DsMMX6KM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWdI4Ci4j1i6pvZ_f8yAhgBHFAHDbDX3F8A54LTmfQHJg&oe=6B1E4964",
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/837359710_18475686793117088_7398105579421740111_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeG8SeUP0QzrEzPMJcoO4EucvrkD6yZ67zW-uQPrJnrvNVFLhxH0OkgAWrbIXdBR7iJ3PbxoCR4IMKs7Ny-n3c_1&_nc_ohc=Ak5LzT62qYEQ7kNvwFkWcat&_nc_oc=AdreaUKpGhow2ttODfIOyzS0Rw6VeK4G3Mi7o_f68udaZF50TKAgChnLxJZFk_xm2xU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUmNaSoq7GP-NKnzHQTL4z3dNgibjIDN8sNhUTmyoUazQ&oe=6B1E1DE1",
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/839010531_18475686820117088_6047351131740068074_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeF7UTrPq1VfJUGB4YWCxJBRVnS0KvEye2dWdLQq8TJ7ZxfuoGYnMtk3_lSKyMsk6VGQMkkuYrg3gZEbEiyj9vix&_nc_ohc=AIIimjejdQUQ7kNvwG600YI&_nc_oc=Adr-La9UMPQFYxjUMaygbnCmY4SpD1v9w0-qfUFl9V6HfKpjIUEQQXA6rYUNpJagYjg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUSVHSCG-XlJInilBtfRmSER4OSGxekHqno43sI5N8Tnw&oe=6B1E47C7",
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/838442932_18475686811117088_5864556815556311462_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeEr4uTN35U2M6Xrp39-JYr7wIdVGcJc4KDAh1UZwlzgoMreoJZJ5BeLgc_SZTR_EmBzTVVHvepJG_L7twQ4MleW&_nc_ohc=asfv0J9IlgMQ7kNvwGsdjJ5&_nc_oc=AdrLikdekSFyHedcy-w-xpUNluzN4lBF8N9l9GU5BYgIta8Cmae0oK-6ZUQA9yLd9XI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWIpzIIAzHm7VKF8ryD_ZdFdkadq6kA3onb0UwOR9Uysg&oe=6B1E207B",
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/839065031_18475686808117088_2191652627043663351_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHjoq18BDmywZkcburSRCPBHTEaOvOEFzYdMRo684QXNt5Idy0fd1fgWglaEo5OIUTFdbeobmpVDluJAHh2CTzG&_nc_ohc=VLMiUq0t_OMQ7kNvwFro4u6&_nc_oc=AdoZ1sidhffUs4G0pyAUIXy2hTGwvLoEyo7zsOePxIUTozulueZxlXix3vTwFALJWjo&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXJ_dTxoK6mI8Rc-G15ApJkaZ_vHMaVydM9IQLXT5kiEA&oe=6B1E4D3B"
    ],
    "metricas": {
     "curtidas": 24,
@@ -884,9 +905,9 @@
    "link": "https://www.instagram.com/p/DeJ7yadlpR_/",
    "legenda": "🎬📷\n\n@fotografomarcosazevedo",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/837303315_18475632091117088_4399128066442966049_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHd2VhQP8Ui0YbTSVz5YNNV0jPgEUGp82rSM-ARQanzapjOAKG3G0zE-fAuv4rqfK-oklru-O7e943yWPa1ileV&_nc_ohc=_F2AmuVxFUEQ7kNvwGD2_gK&_nc_oc=AdraMBy4RkimPIrnxelLr-PKr5hKLskJ6uQcsGdklRf1tvv10TCNFF9dgKjc67Srssw&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWI-WO69yfVvbI4CNENNLxt27ekqiQ355nix_cl8ZJPRA&oe=6B1DE246",
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/833846857_18475632121117088_1874997255128738978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGVt3pVEWXrMN56MeRPiK6Khw-DWOl1zvGHD4NY6XXO8To8A2x02h8onOgxIyp0fcJvBIcBNmVVSLGtZegtra43&_nc_ohc=Rj6Ow1Ge5UUQ7kNvwGGoayo&_nc_oc=AdqEevAKCKtSEBj62NSZdgCsbGYLmOW8TEP4CpqgvqJQqDLmseEYBM7Jzpr1SCI6-mc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWCXrKUbVwanv4Oy0VoOJl4XbSDZozUKp3yLIpxBTTf-w&oe=6B1DC275",
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/835357895_18475632100117088_3792889488910169082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGef_j2yKSH4aZAZH6j52yEIO1rswBsPr0g7WuzAGw-vXYB7tXLL49cOsFiJtBYgkqvsaDlo7UDlRbfJNYzU4EW&_nc_ohc=tJqWKlq4Tm0Q7kNvwGvQyGP&_nc_oc=Adqi-m2ajG6ULFIQ_KjqXJXAxuo2GRsob4BFXPe7QkcfPfdIdn0lL9GDffNWlWUbJsA&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWZyT8iBz7YheLdgkEvwK6iicGvxKIs4iaPZV87I4wiiw&oe=6B1DC744"
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/837303315_18475632091117088_4399128066442966049_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeHd2VhQP8Ui0YbTSVz5YNNV0jPgEUGp82rSM-ARQanzapjOAKG3G0zE-fAuv4rqfK-oklru-O7e943yWPa1ileV&_nc_ohc=_F2AmuVxFUEQ7kNvwGX2INF&_nc_oc=Adq31aLpT5RQ1QlOOs2n_Jhz9psk9BvRCD6L3b2pF_rGQv8VA6OPGT-zqZ-8y214ZrU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUT8gfjJrcb9CbJqbyKB4Dah3fJC3VFeCwkx6c_aHGcTw&oe=6B1E52C6",
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/833846857_18475632121117088_1874997255128738978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGVt3pVEWXrMN56MeRPiK6Khw-DWOl1zvGHD4NY6XXO8To8A2x02h8onOgxIyp0fcJvBIcBNmVVSLGtZegtra43&_nc_ohc=Rj6Ow1Ge5UUQ7kNvwFYT860&_nc_oc=AdrJIOcAMIBWWOzWrOz7PArBGxRq6zCnSZs1KqBV_hpkWd_YCVlHP9PxBkwR0dZInd8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUVJOVHBUwfIeVhz-eJ368mYJyFKz72BEeL5KG6oIHIlQ&oe=6B1E32F5",
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/835357895_18475632100117088_3792889488910169082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGef_j2yKSH4aZAZH6j52yEIO1rswBsPr0g7WuzAGw-vXYB7tXLL49cOsFiJtBYgkqvsaDlo7UDlRbfJNYzU4EW&_nc_ohc=tJqWKlq4Tm0Q7kNvwHH9N5D&_nc_oc=AdprhvHQN0QRqDGD-GsUjsajNFgUmV3faw1n1rjyH3kgEK6y8FuJSVuvpEA5hBBxFG0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXtoJadhDlgfbQ5F4E7h5g0Gs-y48xZqahO2Oh2TQemZQ&oe=6B1E37C4"
    ],
    "metricas": {
     "curtidas": 128,
@@ -907,7 +928,7 @@
    "link": "https://www.instagram.com/reel/DeHx709ITSr/",
    "legenda": "O audiovisual me deixa doido mãe! \n\n#audiovisual #videomaker #fotografo #filmmaker #mobile",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t15.5256-10/838671752_1461518909185919_1252627858820079358_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFjgj1zYd4WEG1j6R5ynlre-hVMizEF5uf6FUyLMQXm56_jheJPF7emzyI6_tkV3DKJ_JzS72ihu0fJVmZkQZrg&_nc_ohc=_AEC0uFWQjAQ7kNvwGe927K&_nc_oc=Ado_2JALwmmVA8_Vj51q3gIHs7m5Vb2vJ8J7ErkBeSlyA7QjC3nQORUXYeacoTFPc3o&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLjsY6vVoOjf09cXjJtmkUPXQUjsCOP82VOfH3I9JllcZaCHcaysbqB-etFNGgj4GPi73pzo35uJA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVeYv60oZ_eKIlyBZWKIMAlZQZkflffKAeHIs_5DCa7wA&oe=6B1DDAA0"
+    "https://scontent-iad3-1.cdninstagram.com/v/t15.5256-10/838671752_1461518909185919_1252627858820079358_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFjgj1zYd4WEG1j6R5ynlre-hVMizEF5uf6FUyLMQXm56_jheJPF7emzyI6_tkV3DKJ_JzS72ihu0fJVmZkQZrg&_nc_ohc=_AEC0uFWQjAQ7kNvwFjh9Qn&_nc_oc=AdrycgIMqB5DcS2ebkXIzmrTisddcA6Zd0voY6jFDQZIy851KC9FHcTmeYNSd04xJcQ&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKLY_fqSSxe94pLW7-UpDvRVgH4-wiFjORnreesfRASj6dIR_oxH6PXlj4MFS78ng-wb2fPSu-rsQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVgrURG-sUElFBMsGnu-oAG4nvG208gxx_eqxPOpEBasA&oe=6B1E4B20"
    ],
    "metricas": {
     "curtidas": 230,
@@ -928,7 +949,7 @@
    "link": "https://www.instagram.com/reel/Dd99ZByIe-w/",
    "legenda": "Ahhhh quer fechar não 😒",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t15.5256-10/831645760_1375131664388754_7703997034909246695_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeGieKZE0TY35QO-euBuxoxnfR6UyXggo819HpTJeCCjzY0KZbinBveFJ0S_MW9e5OSVsco5_zQXFyDxOmK4jehw&_nc_ohc=ocopNV5_YWcQ7kNvwF_gdYs&_nc_oc=AdpQUrlL7QLfPmJiX0id01a6Lz-xVTt47pIzTjt4oauexgu6KncWNo0weUPibGvs_DY&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQIKrwTrQrWiFVBZFQChiFk_REdnQ3bPL7uvyX_PHutjzQ13nHZ01_YnlOGSuQU2acR5hiLsuOPsRA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXl5B9hMNl_aoBcHFf4tFVvO_xpSIuP_X7ioIDLDbUbng&oe=6B1DEAE6"
+    "https://scontent-iad6-1.cdninstagram.com/v/t15.5256-10/831645760_1375131664388754_7703997034909246695_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeGieKZE0TY35QO-euBuxoxnfR6UyXggo819HpTJeCCjzY0KZbinBveFJ0S_MW9e5OSVsco5_zQXFyDxOmK4jehw&_nc_ohc=ocopNV5_YWcQ7kNvwGjh2Ni&_nc_oc=AdoK9EvrBBGpeUHa5F7zKGZ23UhIkdmBJezTs37V6uh71A_2pKJViboKckfXKOWd-3M&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQIt1XEx7NcfvanE8i9MlR65AX2udaktQYuraTEayERhE7e6NUIrJiyc5WyM0yVHQ3lubxybZ0pOxA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUWRwYjmeZ-vuyI0zplH6UPxKVi6nBvX_sMZwEEz_7i6A&oe=6B1E2326"
    ],
    "metricas": {
     "curtidas": 5,
@@ -949,7 +970,7 @@
    "link": "https://www.instagram.com/reel/Dd46oOwOHFI/",
    "legenda": "@monsterenergy ❤️",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/825776432_1065479446300606_3055178648490851672_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeF1P5diWvM4mS2i7IF6n5fWowI8WfIHbDGjAjxZ8gdsMX1S5yOyCqFZ6pbet8L488bInjwl6U8lSgtsXT_oaOFl&_nc_ohc=vWgRHdYMzS8Q7kNvwE8hitN&_nc_oc=AdqYEmOW_y2X02tUNniwVk-G9kTZJuQmgCdUqWJSPhd1pt836Pi4MmThs5JJOxIqhpQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKIv2Ex7GsYloF1_zX2wS5MvC42uWC4-_aMzayyUaN3pzYs1LXjUbJFNHY72KtRbpLCOjQFcGUxGg&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXgXi5xNurTRsd5S4zVepnGfqeSBGzjEE_PUv7DsQqIqw&oe=6B1DCF76"
+    "https://scontent-iad3-1.cdninstagram.com/v/t15.5256-10/825776432_1065479446300606_3055178648490851672_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeF1P5diWvM4mS2i7IF6n5fWowI8WfIHbDGjAjxZ8gdsMX1S5yOyCqFZ6pbet8L488bInjwl6U8lSgtsXT_oaOFl&_nc_ohc=pBTKJH7lM6MQ7kNvwFwLCZ3&_nc_oc=AdopO1560DGzK-udVGP4YwpM0rTvm9akqLs57ksjJQ5oGOeBj9FcjUL_TJg9_tDewGk&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQIC-QeMpunXBnRkM_75eK0JPEvWrjGfgpD2yEIVKOmKZzuChwQEOeNXLi_nHB-BxTMaPwRIUGe-2w&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWp3um9zNv4yMW3kkWldxXRgZ7Mv982J8BYxxGnqxiIRA&oe=6B1E3FF6"
    ],
    "metricas": {
     "curtidas": 7,
@@ -970,7 +991,7 @@
    "link": "https://www.instagram.com/reel/Dd43KYkuSsa/",
    "legenda": "Esse vídeo é o seu sinal. Se ele apareceu pra você, em pouco tempo você irá conquistar o equipamento dos sonhos!\n\n#audiovisual #videomaker #fotografo #filmmaker #mobile",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.71878-15/830594382_1796945681646788_8963875826508103744_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFnl82hu36cgIiys9t7xxmyADOswRNDkLQAM6zBE0OQtCwXIN1vY3eop_QRRaBGZStjhY2iuWKme-gl42rgKKCG&_nc_ohc=GM1wnDMmS2MQ7kNvwHw3wnZ&_nc_oc=AdqJansZLSDZZpRnwZhgl5UOfWwaeLHU-PEjD7kIvFU_2WWQRa3n2RgkkK8E5scffKo&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQK7GQJLSo6TYB_djoFavI-viqwwbdPfz89xOyZyT1_l2Bsa4Glsks9cPgyW7ZBO5LjpeZ80KSNPFA&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQXMvaGL0xy_90oHHfJHViLOFtzy1Z3oZu_zglF9bkmB0g&oe=6B1DF068"
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/830594382_1796945681646788_8963875826508103744_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFnl82hu36cgIiys9t7xxmyADOswRNDkLQAM6zBE0OQtCwXIN1vY3eop_QRRaBGZStjhY2iuWKme-gl42rgKKCG&_nc_ohc=GM1wnDMmS2MQ7kNvwF48sLS&_nc_oc=AdqYlq-BubmalV9cS_9mOIm5AeDgL_vL94XMuqszubB4GlF6X3_hgo82Ueljjw6Xcfg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQIHaKSCeBZs6Jt9ilLxTvTovNeC0OR-FnYlzZtu4qJZUSTianxeGPuqUbcIhC8dRRMYhc_JQF2WDQ&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQUf4P5iWzDQXtfnlT5ecyTyl3S2XnL5iVRP8o6zkRmq_w&oe=6B1E28A8"
    ],
    "metricas": {
     "curtidas": 239,
@@ -991,7 +1012,7 @@
    "link": "https://www.instagram.com/reel/Dd4km7woIZe/",
    "legenda": "Eu acredito no meu potencial 😎",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t15.5256-10/829334437_1562756895133280_8621813179744337548_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHLSpwxWFBxaPth0eUZuG1wgj6RGGJEo2qCPpEYYkSjarhUTgrylwK7J2vuSF-rjAsWxIM5IV3168k8U6wgiaV4&_nc_ohc=VtXI7fE7txUQ7kNvwFmzhWO&_nc_oc=Ado35xQBB9kQLIaFCDxSpvp42Z0Nhjy1oOsXPUsDo-3ue5yP-cD07jCEG5lOCZJcBL0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQJ460uxzyYRzZg3i80KVWS7JRtaXLAXUFT9jWyM0BPdaXZw-spO273WWNv7HtyH-qsPk9TBULR0Rg&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQX9wzj5yTUZsn3myHk907ZROXJCMeUCNJW9WWNQuXo2jQ&oe=6B1DD885"
+    "https://scontent-iad3-2.cdninstagram.com/v/t15.5256-10/829334437_1562756895133280_8621813179744337548_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHLSpwxWFBxaPth0eUZuG1wgj6RGGJEo2qCPpEYYkSjarhUTgrylwK7J2vuSF-rjAsWxIM5IV3168k8U6wgiaV4&_nc_ohc=VtXI7fE7txUQ7kNvwFeJKDB&_nc_oc=AdrLMOV7uJt8YwXD-po0vMY3kWcegCV7i3qh0iFmX-2_gTHspjT1khoZSI5R6ARNGo8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLztjSo2ikT6QlcfYF3TRrLEbxCJVt9g_tWpsY_5hPyUBeAXbnOsd7Q2T3CflthFZdBmgswyI9CPw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUTp8ZvTs2IOnrso7xjbocedGfX5aezjViQRtlwTTZeLw&oe=6B1E4905"
    ],
    "metricas": {
     "curtidas": 18,
@@ -1012,7 +1033,7 @@
    "link": "https://www.instagram.com/reel/Dd4UQeeReQf/",
    "legenda": "Me ajuda nessa? 🥹🙏",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/829381871_2066594220636672_7304777871741088384_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEQhhFtvkT-fxY4m53_5t_aI5oADWeiDkQjmgANZ6IORBQg45aGXay5GmvjUAIwCxxYjJB8Gempl5BDITgOotxc&_nc_ohc=GGPr79HK0okQ7kNvwFQPkI4&_nc_oc=AdoX9XWdPHhMT2c2vhzxmCO2hrow3WJCT4BdjsAQryMlbkICHevHS8AV8tL81nyIK7M&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQK-iNO1KYhLJXw4SleFw8Lkjom2a8VEhA_4GdzSTI9o850AbUPwPtiDiSMAcCIM0psqcudE7R9k0w&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVHu9O_M741ygmFl7Mi8Ewnk-mGSK8a5zmo-Qj-KXCIkw&oe=6B1DD23D"
+    "https://scontent-iad3-1.cdninstagram.com/v/t15.5256-10/829381871_2066594220636672_7304777871741088384_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEQhhFtvkT-fxY4m53_5t_aI5oADWeiDkQjmgANZ6IORBQg45aGXay5GmvjUAIwCxxYjJB8Gempl5BDITgOotxc&_nc_ohc=GGPr79HK0okQ7kNvwGwV98g&_nc_oc=AdqLP1yhlr89PcX80tdvWN88A69OGw1NFoB2ZML-korPzgzmE7OG1J_i12hdluOmp0g&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKlrK9e96MZUPoe0lTZLs2g-Vv9sYeGCbklXNtKZaPGQcM567fOZp2LbyN22qFVZueiCyTI6FE6Kw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQViBxRVL1272Qasw7pnsm2OWS1QYFLzIrzP319m1EzF8A&oe=6B1E42BD"
    ],
    "metricas": {
     "curtidas": 46,
@@ -1033,7 +1054,7 @@
    "link": "https://www.instagram.com/reel/Dd3uXYEoxUF/",
    "legenda": "Nem compara 🤔\n\n#videomaker #audiovisual #fotógrafo #mobile #rec",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/843373005_18476401480117088_7497645125301453168_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFW83mS22Y3w0zEsI7vHFcjArSST9aarrsCtJJP1pquu10azGeeKM87bt3e0TOqmp0NfgucpES2bX2pbWcBNdrP&_nc_ohc=M0Lo721CUoIQ7kNvwGLL_gI&_nc_oc=AdpUpRXQ_TP3a76noR8053I6IOb-QuaZlNBd0jBSknv5260FVw-WPyLxGdHX67Mf4rw&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKaIojt5J19xNYvkVhNkeKcLC4kKLhH1vV2VvTrdx8QLb46H1IPk8JYlfMmAtyKAZAb7sevbkuKlQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUkmVZPEiNylUgaWkrJ-rNRc-223TMCveV9phwUdmx7xw&oe=6B1DE30E"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/843373005_18476401480117088_7497645125301453168_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFW83mS22Y3w0zEsI7vHFcjArSST9aarrsCtJJP1pquu10azGeeKM87bt3e0TOqmp0NfgucpES2bX2pbWcBNdrP&_nc_ohc=M0Lo721CUoIQ7kNvwGzgjhm&_nc_oc=AdobdoboDkqizgb5LxlPvW6vwDrgoxYd1OZi3MYMWk2f5oSnZqEQ6EgnWpWvVmfTp1o&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKFjc6YQ3EDnRhfiHfHqDdNpcNvmQGg_58kef3O3qJrz6m-un_DxVBD0pbHdMPCz0VZ_RgwB4kwwQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWrytlw0kmSVKwvB1DxTE0-Jj5PgCka3XcUoB2GCaEItw&oe=6B1E538E"
    ],
    "metricas": {
     "curtidas": 146,
@@ -1041,7 +1062,7 @@
     "alcance": 1917,
     "salvamentos": 10,
     "compartilhamentos": 7,
-    "views": 2901
+    "views": 2903
    }
   },
   {
@@ -1054,15 +1075,15 @@
    "link": "https://www.instagram.com/reel/Dd3tSh0of0C/",
    "legenda": "Trabalhar muito pra sustentar o caro 🫠",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t15.5256-10/819481992_957984637350434_5023236983755029652_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFI2ZqxjuEdKi6jkRfCoz0PxzmQWDJ__3bHOZBYMn__dgaa4tqndy4zO9Ktz5-B9PkfWUHOx989CeFqcNjXyRKI&_nc_ohc=O8KSxXLibtIQ7kNvwEJ5azd&_nc_oc=AdrGcJyOcGKRGAc4O2p3VgAOFKNDtW6i7lNMmJeJ7rZTQpdK3Wjd0wWaGJh7jQDXnv8&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQIgKE5UgAirLtNg6MCGDFHg3dlUGzea1qGSsf1dj15kK4w5r32CH1QtF1N35NFUTrcqB6lOrzjLHQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXQwVT0Qklbt2bpu2de53nLUIZUjp7k6wdZ2ek3Gwki9g&oe=6B1DD89E"
+    "https://scontent-iad6-1.cdninstagram.com/v/t15.5256-10/819481992_957984637350434_5023236983755029652_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFI2ZqxjuEdKi6jkRfCoz0PxzmQWDJ__3bHOZBYMn__dgaa4tqndy4zO9Ktz5-B9PkfWUHOx989CeFqcNjXyRKI&_nc_ohc=O8KSxXLibtIQ7kNvwG-QYCd&_nc_oc=AdqFHLQkcNKXrtq6LTAl8dNxFmDFUNlKxllLA-ihmvlNwR-9kFbwHjymY-dB6QnXVpM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLvnC-_uZyQFdAvxdTtixtYQHiIDlbLIwsmYu21zx1Er3FiE40VmL5QhuXMNi_LGMCkQczC6WXPOQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXIvH9e9ADhVFB4DCwFF5SIWfL9Geq77X7Lm8YYeb_JVg&oe=6B1E491E"
    ],
    "metricas": {
     "curtidas": 28,
     "comentarios": 0,
-    "alcance": 365,
+    "alcance": 366,
     "salvamentos": 2,
     "compartilhamentos": 6,
-    "views": 429
+    "views": 430
    }
   },
   {
@@ -1075,7 +1096,7 @@
    "link": "https://www.instagram.com/reel/Dd3rzZcoofS/",
    "legenda": "Me segue pra aprender mais sobre audiovisual 📸💻 @brunocostaft \n\n#videomaker #filmmaker #fotografo #mobile #fypppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/829633108_1019615227758745_727285912836186939_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeF-yMksWlNPk2a7pVtBFtNk4RZ6qVNIf3rhFnqpU0h_eszoHiYVBc7ipEoDi69kIJNYMtwX6DTbtIOErpuziqtn&_nc_ohc=-KqFUVpFJosQ7kNvwFnofvO&_nc_oc=AdrK0eHMtKhCtJhQjDR9oI1Zp1VKiu4fpx8ZiC_zi5sWq_Ii1pAGEr7xAz96p3r3ZFs&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQJKc-GHLgwOpodJDsNSSs_IvUS1uGm3-yqsOAqH_JFWyfUF_OfYhqqt3nfBhyWIXjglFTWvT21cMw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUlDVwNnsoZso5Ll_D3P8vq3SpGON1LlstykOT9x-165Q&oe=6B1DE44F"
+    "https://scontent-iad3-2.cdninstagram.com/v/t15.5256-10/829633108_1019615227758745_727285912836186939_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeF-yMksWlNPk2a7pVtBFtNk4RZ6qVNIf3rhFnqpU0h_eszoHiYVBc7ipEoDi69kIJNYMtwX6DTbtIOErpuziqtn&_nc_ohc=-KqFUVpFJosQ7kNvwEXi7OU&_nc_oc=Adp_i_CVpRaDyj-fzw9grYYm-9m7RWpyGzrwTHL-NcBaow34ACGvPu4FdC-vjtH5HkU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQIDYdo83T1dXcIN8Y6MSBMsxVX2GGvSlbM3uDyMwO9e9eOYUCHxh3JNOdp1qaMjeqHBgZ_K1tFm4Q&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUYRJ7cCAdbwiWnLuS0bM0AryzNYRi6E-BkOYIqKMKvig&oe=6B1E54CF"
    ],
    "metricas": {
     "curtidas": 118,
@@ -1096,7 +1117,7 @@
    "link": "https://www.instagram.com/reel/Dd28mHtuLF9/",
    "legenda": "Credo 👻",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/829016782_18474261151117088_6240077037136851667_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH3KXvadZBoEXLk4usiwdfE-udr1JO6ohz652vUk7qiHFUtx2gd0q9Bor9zGCvoCLNKgx0FgsrsLN99FCnsiVny&_nc_ohc=s4vzesbEMPgQ7kNvwG1znJ9&_nc_oc=AdrHL4vq4MSLfk9Dis7bE8T16rKw-oKqjrtigVcwGdGtvDX9cA_vjsP5dvjXEWOTNIE&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQJrgyT3MNKGeooG9lrO9eFeaT6wZNOlYYq6oInZZueEHd3s1LeXOGiEU4AoRVESYcHFdKDrKwFHsQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQV-9gL4dbbCQTZ3o43i3xIpeeXi3nEyGQCbofyyxuzrXQ&oe=6B1DE6E0"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/829016782_18474261151117088_6240077037136851667_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeH3KXvadZBoEXLk4usiwdfE-udr1JO6ohz652vUk7qiHFUtx2gd0q9Bor9zGCvoCLNKgx0FgsrsLN99FCnsiVny&_nc_ohc=s4vzesbEMPgQ7kNvwF526ZU&_nc_oc=AdqrovsDcNUcuuvruO9w_cWzLKP9SijHtBcptAl4FerM6n5JT_Ogy96DTb73xKPwgAE&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQLs5H9VIbPWruqmZNItqsW2gH3mghCtZoe4WcuJPomk4ZYeQS717edAF2pEzMubvBizAAU-WPOf7w&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXMBgBQLYyFuevTHfgkOrV28iU9CneSLhX-_VQqmp_SRg&oe=6B1E1F20"
    ],
    "metricas": {
     "curtidas": 140,
@@ -1117,7 +1138,7 @@
    "link": "https://www.instagram.com/reel/Dd28DbvuApy/",
    "legenda": "Quem concorda respira 😅",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/825270099_18474260605117088_3229958289298886343_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEkwbBbckXaxmVCbtfYEh4DBDSabGNoKxMENJpsY2grEw0bZVD6rEdC6P9J7YYj8seDYaL3fVZ-jPhPWJ5dg44q&_nc_ohc=l3VjOCQ7WlIQ7kNvwFACllK&_nc_oc=Adr88xDuwlyxnsI3I5-bBd162kfWnr4qjl5f3V4GN9SOoVrLQ162qtC_2P3p-s58Ko4&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKK5RshQ_bZ9KlktY3R_NlFT8zq6usKlxTiV9JbWKlR9j9q5e4E6ttv2P4U-U4Q6WoRLKO2ruzgug&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUHMJhETUGNac-pk-6A47KP6zXnYg6KhotWml3hlBnqnA&oe=6B1DE0C3"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/825270099_18474260605117088_3229958289298886343_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEkwbBbckXaxmVCbtfYEh4DBDSabGNoKxMENJpsY2grEw0bZVD6rEdC6P9J7YYj8seDYaL3fVZ-jPhPWJ5dg44q&_nc_ohc=l3VjOCQ7WlIQ7kNvwHJV7xB&_nc_oc=Adryz5FK18AwoLUZalyk-6OkBGZuhTHfK8WuCia38e7UCVhDb_VpZT6Gr7kjwrfgFbU&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQJzO9czRYDfCgOXLRiuud3OON88TxpkdlL9HxvfCQLNosC1n8XzY-FTjQC3wDlWdAHHzUv6GgWdNA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQVbPuyV1K0uBIz5l5SOngB_msxcwALOZiuU9Uzc3L-Eog&oe=6B1E5143"
    ],
    "metricas": {
     "curtidas": 0,
@@ -1138,7 +1159,7 @@
    "link": "https://www.instagram.com/reel/Dd25lqouCZE/",
    "legenda": "Sem depender de ninguém 🙏",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/828599892_1705035857233072_7235734974370554080_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHe-0mlo7i2nMid9EPapyNWhpQhFq0ChlmGlCEWrQKGWeI9IJ3TMlvxLrD_osgaN_ztHYN5sIktv0BdmTb_YM8b&_nc_ohc=UJtJ23EOMDQQ7kNvwGUfhLz&_nc_oc=Adq8qAOjyk9PpnUPSnaEsfDJclj5YBzLKNKw8-ZwoY-BacdOzapVpGFZD8mtIkzEc8M&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKnEqCuck3Pno8ZLfUYJRnjiZWWRebnSwq6I8TSJ2S0Y1JXeiNfxjGnNxyMN2VC72JMY0vlPjJIEQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQW0_zFI-Jp0JgedN0mZh7gfnm8y12AYYYA1Na4zH2bN9Q&oe=6B1DDE43"
+    "https://scontent-iad6-1.cdninstagram.com/v/t15.5256-10/828599892_1705035857233072_7235734974370554080_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHe-0mlo7i2nMid9EPapyNWhpQhFq0ChlmGlCEWrQKGWeI9IJ3TMlvxLrD_osgaN_ztHYN5sIktv0BdmTb_YM8b&_nc_ohc=UJtJ23EOMDQQ7kNvwGhYWgS&_nc_oc=Ado4m0PMqaibCnjZdIEItJxKaeWf_JAw_tHEWwmfjFCXf6Zc5F5CT86hS_OXdY3nSnk&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQK_cYP5EF5EYJKtjtmJnPJgjwskCrlQiOF3M7XBNXnaNHyBLiBCn1eiaoTnyvw85HBPv2UdAZEl5A&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWGFYzBxZ6_QF0QectsnjlbqAcIB127XEcswyRIV2S61A&oe=6B1E4EC3"
    ],
    "metricas": {
     "curtidas": 320,
@@ -1146,7 +1167,7 @@
     "alcance": 3808,
     "salvamentos": 26,
     "compartilhamentos": 34,
-    "views": 4993
+    "views": 4995
    }
   },
   {
@@ -1159,7 +1180,7 @@
    "link": "https://www.instagram.com/reel/Dd2478WOAgU/",
    "legenda": "Me contrata 😅",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/828497006_1467881092065684_8178199509849611300_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEdnQzt_A6O9kDJv3tUaPbSTCSr-b81NPFMJKv5vzU08ZXAFmjIU5j1N66OTTdMFPqtVf-Jx_d5grNVhiGSXC0U&_nc_ohc=1aZe5ooKbBgQ7kNvwHxhcDs&_nc_oc=AdqtNHnLMcMGrSXMYtfHn0ZQNaGF99nZCtANIzKX1Z4ad3HRmr0bd6u18PdAWhtUgrg&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLkrRoknO36ajxNH0x-t9h75P4cHoAZ9Iwcn71QM9nI9nidzzl2-kuHMy5WkOz0ozstLDIMH_JlsA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXZdNL3lS_aexwPqB9UyiWk0jexs_i3qaIV3b3U7RiUdg&oe=6B1DEFD5"
+    "https://scontent-iad3-1.cdninstagram.com/v/t15.5256-10/828497006_1467881092065684_8178199509849611300_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEdnQzt_A6O9kDJv3tUaPbSTCSr-b81NPFMJKv5vzU08ZXAFmjIU5j1N66OTTdMFPqtVf-Jx_d5grNVhiGSXC0U&_nc_ohc=1aZe5ooKbBgQ7kNvwEGfM8D&_nc_oc=Adr4stlD7UYfrkr0h1pl_NXtDZ-95rDfKi60HcbwANuXITuCJJ7UB8bzPVR8eE7gEZc&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQIzblJQosM6z1mcMt1TpqyVagx-NusLAYB1-K1aX3bv4Mk9su1G_wYx8Xmut_17l9lYw2w2eS8AYA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUeXv30F2gB_vdZjqzoTDJqrpIHfA0Hc6k4PUFx9SvH8g&oe=6B1E2815"
    ],
    "metricas": {
     "curtidas": 7,
@@ -1180,7 +1201,7 @@
    "link": "https://www.instagram.com/reel/Dd23AUbOLBQ/",
    "legenda": "Deus é bom 🙌🏻",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/825277411_1114029177628480_7291852487026341802_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFSjeUS02ZVFU4SaOvJ6tbHmO3RCald_GSY7dEJqV38ZL1i35Krkb_t_l2ciuODjEAQ1D5wQxLNDa0nP0g27tFQ&_nc_ohc=t450s6D_tPEQ7kNvwGeVZQD&_nc_oc=AdrVQYJTVPPCr1CkAu4TGFyk4M8Hp7vgMkRTsu_brF0rRJqVzyQLz3_wci062oGoqdQ&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQIs6q1OFsfCB-HHRwZefLmmdPsnbg_LaEe_jmz6rEzmyGrv8ijPa4aVgGh12ASwJ64zR07aSEcL7Q&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQWRHpc89ugN_UwUkN0XvRLiyskQ6lhXgnrqmQ7C_EJIFg&oe=6B1DBAE0"
+    "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/825277411_1114029177628480_7291852487026341802_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFSjeUS02ZVFU4SaOvJ6tbHmO3RCald_GSY7dEJqV38ZL1i35Krkb_t_l2ciuODjEAQ1D5wQxLNDa0nP0g27tFQ&_nc_ohc=t450s6D_tPEQ7kNvwEJYN_X&_nc_oc=AdpFQbYY_vGH0fKCEO1QcpnwqyRuLggU4HhrDUpeoSWhPVUP9zovV1OpXhRybcJO0vA&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKAjHLUSn5VtWybcBjhQcBMfirUBbr2eM50Y18cSgQCfkXjN-TdSlAbMgO_yhOItaBcr64770bHTQ&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQUWVbrQnS6GHU9HORorQukc0Dz5BTIwDTDJA5QUixLEcA&oe=6B1E2B60"
    ],
    "metricas": {
     "curtidas": 26,
@@ -1201,7 +1222,7 @@
    "link": "https://www.instagram.com/reel/Dd2wcRluFlv/",
    "legenda": "A verdade tem que ser dita 😫",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t15.5256-10/828496910_938903825507908_4814398809908812803_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHY5PvKzPE71poxoWNgibJixOZk0Ku3hmjE5mTQq7eGaDej6fkOSgxVRWIFgYYKnUM9G-e8CvlE8MyOzaFhM-s0&_nc_ohc=Oa1iHK_DHGQQ7kNvwGXBQq6&_nc_oc=AdoH0_9nX0FUFN-zSw-Uvw5FZlDr7_77Aq9HNKw8GwXxiMXTV24te5wyvHAo7bvu5Q0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQJ_9Pk63BrpJLYshvfJ9X4T_2cvorOwsVj3kXh5wsgDFYwBmpwTNgorUA-5DRDnXuiCVAcjc301Xg&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWdbngmhppPuVsn2TnDz005UN0knwXCMZmmwKiiuCjuLA&oe=6B1DC2FC"
+    "https://scontent-iad3-1.cdninstagram.com/v/t15.5256-10/828496910_938903825507908_4814398809908812803_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeHY5PvKzPE71poxoWNgibJixOZk0Ku3hmjE5mTQq7eGaDej6fkOSgxVRWIFgYYKnUM9G-e8CvlE8MyOzaFhM-s0&_nc_ohc=Oa1iHK_DHGQQ7kNvwEKAbw9&_nc_oc=Adq2HUqpfDDsfvWKJCYzq-B8O6f3QRIpJMNGOcrK-AljvZHbU7cDVX_CJ4753ZVgqhA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQJUUNN1UJ4xxo28haVmrunr_DM0bnT_kx3-pzuteSpxvh95c4PxMTOe8tpkWwZJbC_Wh-pMSyLNMA&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQXIEXYl5oSr8Ef68zz0RBCvOxTSg8uLylqXHdeobhDuVA&oe=6B1E337C"
    ],
    "metricas": {
     "curtidas": 316,
@@ -1209,7 +1230,7 @@
     "alcance": 4374,
     "salvamentos": 23,
     "compartilhamentos": 173,
-    "views": 6300
+    "views": 6303
    }
   },
   {
@@ -1222,7 +1243,7 @@
    "link": "https://www.instagram.com/reel/Dd2noQls6ZU/",
    "legenda": "Me ajuda a bater 10k ? \n\n#audiovisual #videomaker #fotografo #mobile #filmmaker",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t15.5256-10/828497028_1437346544982369_385465350522890687_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFv2SjOam1TUPdTf5rd8uf9WBu_Rs0w1uBYG79GzTDW4GF4YhsRFOzTSMmOlyxweHqGUVXT692NDZaLZPrNQsS-&_nc_ohc=ZddAeCxaPIAQ7kNvwG_pY61&_nc_oc=Adp9Y7jLvrJniol0kXx3m_6BAhjTUmHlkBXBQH6qsZNWlef_MAguIU3fdyAHT3DXmjc&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQKGAbzCpg0rDCAxYbDP2niuwWc_nInsTYtJFtSqc5NxR3Yw2iVkidC7_KWArVvXLWXC1FloxL7qaw&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQX0xsvhNXlC_I-UzRs9nlC62D4CBcUhsuRFW2sYWZMfHA&oe=6B1DDD73"
+    "https://scontent-iad3-2.cdninstagram.com/v/t15.5256-10/828497028_1437346544982369_385465350522890687_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeFv2SjOam1TUPdTf5rd8uf9WBu_Rs0w1uBYG79GzTDW4GF4YhsRFOzTSMmOlyxweHqGUVXT692NDZaLZPrNQsS-&_nc_ohc=ZddAeCxaPIAQ7kNvwFkdzWO&_nc_oc=AdrDLJlXss-Wnahnx-au9icHyS0J3-kRbpfp8E-mftcrnubP7kcMmr3rBNKdBqcnUj8&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQKVl2JG_Mvf18XliKKv5h1sL3gwInNqplnLlX1eTMzvie73SXALIMSNSpEESlbZu1wx99ZWwVen-A&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQWMqY660PG9o1YOub-hjlRyyfByshDWZqf0g8BJeE1Pag&oe=6B1E4DF3"
    ],
    "metricas": {
     "curtidas": 7,
@@ -1243,7 +1264,7 @@
    "link": "https://www.instagram.com/p/DdzltiDI5EJ/",
    "legenda": "Tá acontecendo alguma coisa que eu perdi?\n\n#audiovisual #camera #fotógrafo #videmaker #mobile",
    "midias": [
-    "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/825276787_18474034648117088_1056781584413213270_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGkMzhaOwDh8q_AQbrsNSP1sujsVPdlS_Cy6OxU92VL8DSlZIk8hI-41_upYW4cXbBxRaEP1tYXY5rbXh6CNoWt&_nc_ohc=F-OuGz_EFL8Q7kNvwG3ZJGi&_nc_oc=AdowdP7QOjOw-YxruZTUqEQzJb2X_VAOIEC4VZYwPU8hc7D9e7-xXFJEbBdYgDjL9-k&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWkHA_7Gm5hQyvFojXZGyAZvmUmjMfCFTKdLDW_hKAF4w&oe=6B1DBA1A"
+    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/825276787_18474034648117088_1056781584413213270_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_eui2=AeGkMzhaOwDh8q_AQbrsNSP1sujsVPdlS_Cy6OxU92VL8DSlZIk8hI-41_upYW4cXbBxRaEP1tYXY5rbXh6CNoWt&_nc_ohc=F-OuGz_EFL8Q7kNvwGww88I&_nc_oc=AdrwQTaqJ-8Nwa9FdoZFllRcaKyezGifY0ASa-sxZNq3a2CHphwglMkbEMYUwYigfp0&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU9yRWgpysu1SE4LDsTI1IH-vcO9LgevAwQNf5kCRigQg&oe=6B1E2A9A"
    ],
    "metricas": {
     "curtidas": 39,
@@ -1264,36 +1285,15 @@
    "link": "https://www.instagram.com/reel/DdwwsJ3ojxP/",
    "legenda": "Me segue se você não sabia disso • @brunocostaft\n\n#audiovisual #video #mobile #camera #videomaker",
    "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t51.71878-15/825322757_1097264679352503_2972702472411573873_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEwTAhlaCSs7PzpbnETQi2TXLv5vw2HHSpcu_m_DYcdKi7iOTSTkCAHIgje-OJ9HN2HErEDovTyYAVJuohqNp8m&_nc_ohc=Ij9R6ZxkrQEQ7kNvwECssc2&_nc_oc=Adrz5UYw52iMvYGTOkGGFkTkBIJej_zys3ZCYpm48cw3KGuzm3vthkqzWtP5HgU8_oA&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQIIBA6ZkSEpw9-qL4U5RIaegf4yyRmEMDQZPTt_rWWeQIwBL78bVacFrOSQPcfnYV5d0ZrLaUcw6w&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQWwM_Vr5zrJnJvMR-HdEuqexiYtuV0hXz1_cDwCJNxtBA&oe=6B1DF195"
+    "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/825322757_1097264679352503_2972702472411573873_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeEwTAhlaCSs7PzpbnETQi2TXLv5vw2HHSpcu_m_DYcdKi7iOTSTkCAHIgje-OJ9HN2HErEDovTyYAVJuohqNp8m&_nc_ohc=Ij9R6ZxkrQEQ7kNvwH5dnDR&_nc_oc=AdpyFiuUUqjbtkUpnB-yjppMzOGCHwcMnxicZxAIHjoLtFbuqaQHH63tKf5kOPNXFnY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=Jx-0GNZKdsBg8xHi-ja2Ww&_nc_tpa=Q5bMBQI57YSnR4QoPpTK5LC1j-fb90StZoUAfAvVt9cw667UZ4Lx9ZQD3OvYpFDEEZ4H0sQ5Gq7bZcGNAg&_nc_ct=FQQ1Ciw8FQoVCAAAAA&oh=00_AQVqL3tMVZMBFb1KEwxpJLummOqs5ZTReEkfhYybtDLeQA&oe=6B1E29D5"
    ],
    "metricas": {
     "curtidas": 1318,
     "comentarios": 49,
-    "alcance": 31045,
+    "alcance": 31046,
     "salvamentos": 488,
     "compartilhamentos": 900,
-    "views": 35818
-   }
-  },
-  {
-   "id": "17950377111328532",
-   "origem": "instagram",
-   "titulo": "Essa dica salvou meu áudio! Segue aí @brunocostaft ",
-   "tipo": "reel",
-   "quando": "2026-09-25T21:17:25+00:00",
-   "status": "publicado",
-   "link": "https://www.instagram.com/reel/DduYKv0oFYq/",
-   "legenda": "Essa dica salvou meu áudio! Segue aí @brunocostaft \n\n#audiovisual #videomaker #filmmaker #mobile #video",
-   "midias": [
-    "https://scontent-sjc3-1.cdninstagram.com/v/t15.5256-10/824126530_1348536357354678_6259586115933308780_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_eui2=AeE4GPXayyPHVueWFORnxzc7Nd2APCMe36k13YA8Ix7fqefPiwMOrHvi7KnToovikQoqPMLF6JSe6KVk0Dp_TrQ1&_nc_ohc=s-5OT1-rip0Q7kNvwHsqZNk&_nc_oc=AdpxfCe9iooyTt_F-vr5vMVyyoYGtLkETq1sBp6lucs6ZrahFnRq3Ta0bQ2Jl-bgEBc&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&edm=AFF3FJ0EAAAA&_nc_gid=pVEx0iyECbOv3tCfbkDOiQ&_nc_tpa=Q5bMBQLgEn-C11cGaqnPG0DBV35Z6a6CaJu8ubMvnNqB_B2sfsim6kzH9fEfrUEF1cb_C3SYLKwblVMKxQ&_nc_ct=FQQ1Ciw8FQoVBAAAAA&oh=00_AQUC3OZcQseBt0uee5hA8u77fhgQj5xtOZD_j6l-bNro1A&oe=6B1DE86D"
-   ],
-   "metricas": {
-    "curtidas": 1769,
-    "comentarios": 92,
-    "alcance": 31568,
-    "salvamentos": 471,
-    "compartilhamentos": 646,
-    "views": 44988
+    "views": 35819
    }
   }
  ]
