@@ -1,0 +1,16 @@
+Câmera lenta travando? Quase sempre é porque você gravou em 30 quadros.
+
+Pra ficar lento e liso, você precisa gravar mais quadros do que vai mostrar.
+
+60p numa timeline 24p: 2,5× mais lento
+120p numa timeline 24p: 5× mais lento
+
+Gravou em 30 e puxou a velocidade pra baixo? O programa não tem quadro sobrando, então repete os mesmos e fica tudo picotado.
+
+No Premiere: botão direito no clipe > Modificar > Interpretar filmagem > 24. O clipe já entra lento e lisinho na timeline.
+
+E não esquece do obturador: gravando em 120, vai pra 1/250.
+
+Salva pra lembrar na próxima gravação.
+
+#cameralenta #videomaker #filmmaking #dicadecamera #slowmotion
